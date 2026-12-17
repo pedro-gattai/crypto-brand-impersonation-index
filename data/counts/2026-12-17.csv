@@ -1,34 +1,133 @@
-brand_id,brand,type,region,registered_domains,addresses,on_shared_hosting,in_scamsniffer,in_metamask
-coinbase,Coinbase,exchange,global,2570,4840,2035,1022,3952
-metamask,MetaMask,wallet,global,1516,2979,1351,1463,1624
-binance,Binance,exchange,global,1367,1518,118,650,876
-lido,Lido,defi,global,1264,1520,181,1408,122
-uniswap,Uniswap,defi,global,1130,1569,333,1222,372
-trustwallet,Trust Wallet,wallet,global,1048,1569,470,468,1151
-aave,Aave,defi,global,1042,1183,126,965,273
-ledger,Ledger,wallet,global,903,1838,927,248,1599
-okx,OKX,exchange,global,837,1624,777,668,1054
-trezor,Trezor,wallet,global,692,2281,1566,109,2181
-pancakeswap,PancakeSwap,defi,global,627,981,320,898,94
-kraken,Kraken,exchange,global,584,769,161,105,666
-hyperliquid,Hyperliquid,defi,global,583,722,131,465,291
-1inch,1inch,defi,global,564,685,96,546,148
-curve,Curve,defi,global,312,1134,796,343,831
-jupiter,Jupiter,defi,global,242,333,77,259,82
-bitget,Bitget,exchange,global,240,275,30,160,123
-rabby,Rabby,wallet,global,229,886,581,121,769
-raydium,Raydium,defi,global,224,304,70,238,80
-kucoin,KuCoin,exchange,global,201,217,16,144,74
-bybit,Bybit,exchange,global,190,210,17,114,97
-exodus,Exodus,wallet,global,139,697,432,156,542
-phantom,Phantom,wallet,global,125,387,256,92,302
-safepal,SafePal,wallet,global,115,127,12,46,83
-mexc,MEXC,exchange,global,110,112,2,38,74
-bitso,Bitso,exchange,latam,6,6,0,2,4
-foxbit,Foxbit,exchange,latam,2,2,0,0,2
-mercadobitcoin,Mercado Bitcoin,exchange,latam,2,2,0,2,0
-bipa,Bipa,exchange,latam,0,0,0,0,0
-bity,Bity,exchange,latam,0,0,0,0,0
-coinext,Coinext,exchange,latam,0,1,1,0,1
-novadax,NovaDAX,exchange,latam,0,0,0,0,0
-ripio,Ripio,exchange,latam,0,0,0,0,0
+brand_id,brand,type,region,registered_domains,addresses,on_shared_hosting,in_scamsniffer,in_metamask,count_status
+coinbase,Coinbase,exchange,global,2569,4805,2001,1022,3917,reviewed
+metamask,MetaMask,wallet,global,1516,2936,1308,1463,1581,reviewed
+binance,Binance,exchange,global,1367,1518,118,650,876,reviewed
+zksync,ZKsync,network,global,1176,1398,167,1380,23,reviewed
+lido,Lido,defi,global,1160,1402,172,1295,117,reviewed
+uniswap,Uniswap,defi,global,1130,1569,333,1222,372,reviewed
+arbitrum,Arbitrum,network,global,1071,1465,122,1405,78,reviewed
+trustwallet,Trust Wallet,wallet,global,1047,1568,470,468,1150,reviewed
+aave,Aave,defi,global,1041,1182,126,964,273,reviewed
+layerzero,LayerZero,service,global,980,1146,73,1133,17,reviewed
+okx,OKX,exchange,global,835,1622,777,667,1053,reviewed
+ledger,Ledger,wallet,global,834,1741,902,237,1512,reviewed
+eigencloud,EigenCloud (formerly EigenLayer),defi,global,811,972,119,944,30,reviewed
+starknet,Starknet,network,global,807,962,138,891,82,reviewed
+optimism,Optimism,network,global,794,871,53,859,16,reviewed
+opensea,OpenSea,service,global,782,2685,1844,2544,197,reviewed
+ethena,Ethena,defi,global,773,1078,257,853,260,reviewed
+pendle,Pendle,defi,global,729,812,68,671,190,reviewed
+blur,Blur,service,global,726,842,68,835,9,reviewed
+trezor,Trezor,wallet,global,692,2281,1566,109,2181,reviewed
+renzo,Renzo,defi,global,668,780,88,779,1,reviewed
+etherfi,ether.fi,defi,global,654,847,186,668,232,reviewed
+pancakeswap,PancakeSwap,defi,global,652,1028,340,936,105,reviewed
+linea,Linea,network,global,634,767,126,760,11,reviewed
+aerodrome,Aerodrome (now Aero),defi,global,630,697,52,593,116,reviewed
+monad,Monad,network,global,621,693,52,609,97,reviewed
+polymarket,Polymarket,service,global,606,749,127,104,660,reviewed
+hyperliquid,Hyperliquid,defi,global,583,722,131,465,291,reviewed
+1inch,1inch,defi,global,564,685,96,546,148,reviewed
+pumpfun,Pump.fun,defi,global,562,668,65,513,293,reviewed
+wormhole,Wormhole,service,global,513,694,161,680,18,reviewed
+berachain,Berachain,network,global,470,495,11,488,7,reviewed
+kraken,Kraken,exchange,global,462,606,127,70,537,reviewed
+debank,DeBank,service,global,351,429,62,407,25,reviewed
+ondo,Ondo Finance,defi,global,326,349,20,224,142,reviewed
+kelp,Kelp DAO,defi,global,315,341,18,335,9,reviewed
+curve,Curve,defi,global,312,1134,796,343,831,reviewed
+morpho,Morpho,defi,global,311,349,37,205,165,reviewed
+polygon,Polygon,network,global,307,329,15,303,26,reviewed
+tether,Tether,service,global,304,392,23,370,24,reviewed
+sky,Sky (formerly Maker),defi,global,299,316,12,221,104,reviewed
+stargate,Stargate,defi,global,281,305,21,292,17,reviewed
+dydx,dYdX,defi,global,261,331,55,262,70,reviewed
+walletconnect,WalletConnect,service,global,258,392,130,358,39,reviewed
+robinhood,Robinhood,exchange,na,253,582,303,96,528,reviewed
+jupiter,Jupiter,defi,global,242,333,77,259,82,reviewed
+xaman,Xaman (formerly Xumm),wallet,global,241,273,29,130,221,reviewed
+bitget,Bitget,exchange,global,240,275,30,160,123,reviewed
+jito,Jito,defi,global,227,284,27,256,31,reviewed
+rabby,Rabby,wallet,global,227,884,581,119,769,reviewed
+htx,HTX (formerly Huobi),exchange,global,224,259,31,27,232,reviewed
+raydium,Raydium,defi,global,224,304,70,238,80,reviewed
+rocketpool,Rocket Pool,defi,global,217,247,22,234,19,reviewed
+spark,Spark,defi,global,201,209,5,165,52,reviewed
+kucoin,KuCoin,exchange,global,200,216,16,143,74,reviewed
+aster,Aster,defi,global,198,217,17,157,73,reviewed
+balancer,Balancer,defi,global,195,219,19,197,29,reviewed
+bybit,Bybit,exchange,global,189,208,16,112,97,reviewed
+magiceden,Magic Eden,service,global,180,246,52,224,22,reviewed
+revokecash,Revoke.cash,service,global,166,203,32,200,6,reviewed
+kamino,Kamino,defi,global,153,211,37,152,72,reviewed
+exodus,Exodus,wallet,global,139,697,432,156,542,reviewed
+phantom,Phantom,wallet,global,125,387,256,92,302,reviewed
+circle,Circle (USDC),service,global,120,142,7,139,4,reviewed
+changenow,ChangeNOW,exchange,global,116,117,1,22,96,reviewed
+safepal,SafePal,wallet,global,115,127,12,46,83,reviewed
+tronlink,TronLink,wallet,global,115,138,16,39,99,reviewed
+gmx,GMX,defi,global,107,115,4,115,1,reviewed
+meteora,Meteora,defi,global,106,148,35,89,68,reviewed
+mexc,MEXC,exchange,global,103,105,2,34,71,reviewed
+tonkeeper,Tonkeeper (now Keeper),wallet,global,98,103,5,96,8,reviewed
+changelly,Changelly,exchange,global,94,97,3,25,72,reviewed
+gemini,Gemini,exchange,na,90,91,1,29,62,reviewed
+uphold,Uphold,exchange,global,87,205,38,20,185,reviewed
+compound,Compound,defi,global,85,94,8,86,8,reviewed
+simpleswap,SimpleSwap,exchange,global,85,86,1,8,79,reviewed
+sushiswap,SushiSwap,defi,global,83,97,7,54,45,reviewed
+dexscreener,DEX Screener,service,global,82,99,15,70,39,reviewed
+imtoken,imToken,wallet,global,79,83,2,36,48,reviewed
+zerion,Zerion,wallet,global,79,165,78,90,80,reviewed
+gate,Gate,exchange,global,76,77,1,60,17,reviewed
+safe,Safe,wallet,global,71,112,7,104,8,reviewed
+ronin,Ronin,network,global,70,105,24,86,21,reviewed
+backpack,Backpack,exchange,global,69,103,31,76,30,reviewed
+bitkub,Bitkub,exchange,apac,69,76,7,66,10,reviewed
+nexo,Nexo,exchange,global,65,68,2,64,5,reviewed
+coingecko,CoinGecko,service,global,62,67,4,52,18,reviewed
+tangem,Tangem,wallet,global,61,71,8,18,53,reviewed
+etherscan,Etherscan,service,global,60,88,27,51,37,reviewed
+coinmarketcap,CoinMarketCap,service,global,58,66,8,52,17,reviewed
+myetherwallet,MyEtherWallet (MEW),wallet,global,58,61,3,30,38,reviewed
+bitfinex,Bitfinex,exchange,global,49,49,0,22,27,small_sample
+poloniex,Poloniex,exchange,global,45,46,1,25,22,small_sample
+solflare,Solflare,wallet,global,41,48,7,14,34,small_sample
+deribit,Deribit,exchange,global,40,41,1,4,38,small_sample
+bitmart,BitMart,exchange,global,37,38,1,14,25,small_sample
+orca,Orca,defi,global,35,59,12,51,9,reviewed
+ellipal,ELLIPAL,wallet,global,34,41,7,8,33,small_sample
+atomicwallet,Atomic Wallet,wallet,global,30,34,2,7,27,small_sample
+bitstamp,Bitstamp,exchange,global,27,43,16,13,30,small_sample
+tokenpocket,TokenPocket,wallet,global,27,29,2,12,18,small_sample
+bingx,BingX,exchange,global,26,26,0,16,10,small_sample
+electrum,Electrum,wallet,global,24,24,0,7,18,small_sample
+bitflyer,bitFlyer,exchange,apac,22,24,2,14,10,small_sample
+swyftx,Swyftx,exchange,apac,20,20,0,4,16,small_sample
+bitvavo,Bitvavo,exchange,emea,18,21,1,12,10,small_sample
+bluewallet,BlueWallet,wallet,global,17,17,0,1,16,small_sample
+coincheck,Coincheck,exchange,apac,17,17,0,10,7,small_sample
+bitpanda,Bitpanda,exchange,emea,16,20,4,16,4,small_sample
+rainbow,Rainbow,wallet,global,16,20,4,13,7,small_sample
+cryptocom,Crypto.com,exchange,global,14,18,4,4,14,small_sample
+luno,Luno,exchange,emea,13,14,1,4,10,small_sample
+lbank,LBank,exchange,global,12,12,0,0,12,small_sample
+bithumb,Bithumb,exchange,apac,11,13,2,9,4,small_sample
+upbit,Upbit,exchange,apac,11,11,0,6,5,small_sample
+whitebit,WhiteBIT,exchange,global,11,13,2,5,10,small_sample
+paribu,Paribu,exchange,emea,10,10,0,1,9,small_sample
+onekey,OneKey,wallet,global,8,8,0,1,8,small_sample
+wazirx,WazirX,exchange,apac,8,10,2,9,1,small_sample
+bitso,Bitso,exchange,latam,6,6,0,2,4,small_sample
+coindcx,CoinDCX,exchange,apac,6,6,0,1,5,small_sample
+coinex,CoinEx,exchange,global,6,7,1,4,3,small_sample
+indodax,Indodax,exchange,apac,6,6,0,6,0,small_sample
+foxbit,Foxbit,exchange,latam,2,2,0,0,2,small_sample
+mercadobitcoin,Mercado Bitcoin,exchange,latam,2,2,0,2,0,small_sample
+btcturk,BtcTurk,exchange,emea,1,1,0,0,1,small_sample
+bipa,Bipa,exchange,latam,0,0,0,0,0,small_sample
+bity,Bity,exchange,latam,0,0,0,0,0,small_sample
+coinext,Coinext,exchange,latam,0,0,0,0,0,small_sample
+novadax,NovaDAX,exchange,latam,0,0,0,0,0,small_sample
+ripio,Ripio,exchange,latam,0,0,0,0,0,small_sample
+valr,VALR,exchange,emea,0,0,0,0,0,small_sample

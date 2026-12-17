@@ -13,8 +13,11 @@ from xml.sax.saxutils import escape
 
 from index_lib import ROOT, load_brands
 
-TYPE = {"en": {"wallet": "Wallet", "exchange": "Exchange", "defi": "DEX / DeFi"},
-        "pt": {"wallet": "Carteira", "exchange": "Corretora", "defi": "DEX / DeFi"}}
+TYPE = {"en": {"wallet": "Wallet", "exchange": "Exchange", "defi": "DEX / DeFi", "network": "Network", "service": "Service"},
+        "pt": {"wallet": "Carteira", "exchange": "Corretora", "defi": "DEX / DeFi",
+               "network": "Rede", "service": "Serviço"}}
+PLURAL = {"en": {"exchange": "exchanges", "wallet": "wallets", "defi": "DeFi protocols", "network": "networks", "service": "services"},
+          "pt": {"exchange": "corretoras", "wallet": "carteiras", "defi": "protocolos DeFi", "network": "redes", "service": "serviços"}}
 INK = {  # chart surface, primary ink, secondary ink, bar, baseline
     "light": ("#ffffff", "#191919", "#666666", "#257de0", "#c2c2c2"),
     "dark": ("#191919", "#efefef", "#9c9c9c", "#338ced", "#474747"),
@@ -59,17 +62,25 @@ def blocks(lang, brands, rows, summary, addresses):
     total, day = summary["total"], summary["date"]
     pct = round(100 * total["on_shared_hosting"] / total["addresses"])
     confirmed = sum(len(b["official_domains"]) for b in brands)
-    pending = [(d["domain"], b["name"]) for b in brands for d in b.get("unconfirmed_domains", [])]
-    table = "\n".join(f"| {r['brand']} | {TYPE[lang][r['type']]} | {n(r['registered_domains'])} | {n(r['addresses'])} |" for r in rows[:12])
-    names = ", ".join(f"`{d}`" for d, _ in pending)
+    unconfirmed = [d for b in brands for d in b.get("unconfirmed_domains", [])]
+    # Not every unconfirmed domain is a task: some were hijacked, suspended or are passing mirrors.
+    pending = [(d["domain"], d["why"]) for d in unconfirmed
+               if not re.search(r"hijack|suspended|mirror|shows no site|name servers|too recent", d["why"])]
+    table = "\n".join(f"| {r['brand']} | {TYPE[lang][r['type']]} | {n(r['registered_domains'])} | {n(r['addresses'])} |" for r in rows[:20])
+    names = ", ".join(f"`{d}`" for d, _ in pending[:12])
+    rest = len(pending) - 12
+    kinds = ", ".join(f"{sum(b['type'] == t for b in brands)} {PLURAL[lang][t]}" for t in PLURAL[lang])
+    skipped = ", ".join(b["name"] for b in brands if b["count"]["status"] == "not_counted")
     if lang == "en":
         out = {
             "summary": f"**{day}:** {n(total['addresses'])} listed phishing addresses use the name of one of {len(brands)} brands, on "
                        f"{n(total['registered_domains'])} registered domains. {pct}% of the addresses sit on free hosting or site builders.",
             "table": "| Brand | Type | Registered domains | Addresses |\n|---|---|---:|---:|\n" + table
                      + f"\n\nAll brands: [`data/counts/{day}.csv`](data/counts/{day}.csv)",
-            "brands": f"{len(brands)} brands, {confirmed} confirmed domains, {len(pending)} waiting for better evidence.",
-            "pending": f"Find independent evidence for one of these {len(pending)} domains: {names}.",
+            "brands": f"**{len(brands)} brands** ({kinds}), {confirmed} confirmed domains, {len(unconfirmed)} not confirmed."
+                      + (f" Not counted, because the name is too common: {skipped}." if skipped else ""),
+            "pending": f"Find independent evidence for one of these {len(pending)} domains: {names}"
+                       + (f" and {rest} more in [`data/brands.json`](data/brands.json)." if rest > 0 else "."),
         }
         head, warn = "| Network | Address |", "Check the address here and in [`support/addresses.json`](support/addresses.json) before sending. We never ask for donations by message."
     else:
@@ -78,8 +89,10 @@ def blocks(lang, brands, rows, summary, addresses):
                        f"{n(total['registered_domains'])} domínios registrados. {pct}% dos endereços estão em hospedagem gratuita ou construtores de site.",
             "table": "| Marca | Tipo | Domínios registrados | Endereços |\n|---|---|---:|---:|\n" + table
                      + f"\n\nTodas as marcas: [`data/counts/{day}.csv`](data/counts/{day}.csv)",
-            "brands": f"{len(brands)} marcas, {confirmed} domínios confirmados e {len(pending)} à espera de prova melhor.",
-            "pending": f"Ache uma prova independente para um destes {len(pending)} domínios: {names}.",
+            "brands": f"**{len(brands)} marcas** ({kinds}), {confirmed} domínios confirmados e {len(unconfirmed)} não confirmados."
+                      + (f" Fora da contagem, porque o nome é comum demais: {skipped}." if skipped else ""),
+            "pending": f"Ache uma prova independente para um destes {len(pending)} domínios: {names}"
+                       + (f" e mais {rest} em [`data/brands.json`](data/brands.json)." if rest > 0 else "."),
         }
         head, warn = "| Rede | Endereço |", "Confira o endereço aqui e em [`support/addresses.json`](support/addresses.json) antes de enviar. Nunca pedimos doação por mensagem."
     out["support"] = (head + "\n|---|---|\n" + "\n".join(f"| {a['label']} | `{a['address']}` |" for a in addresses) + "\n\n" + warn) if addresses else (
@@ -107,7 +120,8 @@ def outputs():
     for a in addresses:
         if not re.fullmatch(ADDRESS.get(a["network"], r"(?!)"), a["address"]):
             raise SystemExit(f"support/addresses.json: bad {a['network']} address")
-    flat = {d["domain"]: b["id"] for b in brands for d in b["official_domains"]}
+    # Domains of brands that closed stay in data/ only: they tend to be sold or to expire.
+    flat = {d["domain"]: b["id"] for b in brands if b.get("status") != "closed" for d in b["official_domains"]}
     numeric = [{k: (int(v) if v.isdigit() else v) for k, v in r.items()} for r in rows]
     out = {
         "dist/official-domains.json": dump(dict(sorted(flat.items()))),

@@ -14,7 +14,7 @@
 </picture>
 
 <!-- summary:start -->
-**2026-12-17:** 28,708 listed phishing addresses use the name of one of 33 brands, on 16,676 registered domains. 38% of the addresses sit on free hosting or site builders.
+**2026-12-17:** 56,610 listed phishing addresses use the name of one of 132 brands, on 37,891 registered domains. 28% of the addresses sit on free hosting or site builders.
 <!-- summary:end -->
 
 ## Why
@@ -30,7 +30,7 @@ Blocklists tell you which sites are bad. They do not tell you **which address is
 
 ## Use the official domains
 
-One flat file, `domain → brand`, no key and no sign-up:
+One flat file, `domain → brand`, no key and no sign-up. Brands that closed are left out, because their domains tend to be sold:
 
 ```bash
 curl -s https://raw.githubusercontent.com/pedro-gattai/crypto-brand-impersonation-index/main/dist/official-domains.json
@@ -78,18 +78,26 @@ Pin a release or a commit in production. Files are described in [docs/DATA.md](d
 <!-- table:start -->
 | Brand | Type | Registered domains | Addresses |
 |---|---|---:|---:|
-| Coinbase | Exchange | 2,570 | 4,840 |
-| MetaMask | Wallet | 1,516 | 2,979 |
+| Coinbase | Exchange | 2,569 | 4,805 |
+| MetaMask | Wallet | 1,516 | 2,936 |
 | Binance | Exchange | 1,367 | 1,518 |
-| Lido | DEX / DeFi | 1,264 | 1,520 |
+| ZKsync | Network | 1,176 | 1,398 |
+| Lido | DEX / DeFi | 1,160 | 1,402 |
 | Uniswap | DEX / DeFi | 1,130 | 1,569 |
-| Trust Wallet | Wallet | 1,048 | 1,569 |
-| Aave | DEX / DeFi | 1,042 | 1,183 |
-| Ledger | Wallet | 903 | 1,838 |
-| OKX | Exchange | 837 | 1,624 |
+| Arbitrum | Network | 1,071 | 1,465 |
+| Trust Wallet | Wallet | 1,047 | 1,568 |
+| Aave | DEX / DeFi | 1,041 | 1,182 |
+| LayerZero | Service | 980 | 1,146 |
+| OKX | Exchange | 835 | 1,622 |
+| Ledger | Wallet | 834 | 1,741 |
+| EigenCloud (formerly EigenLayer) | DEX / DeFi | 811 | 972 |
+| Starknet | Network | 807 | 962 |
+| Optimism | Network | 794 | 871 |
+| OpenSea | Service | 782 | 2,685 |
+| Ethena | DEX / DeFi | 773 | 1,078 |
+| Pendle | DEX / DeFi | 729 | 812 |
+| Blur | Service | 726 | 842 |
 | Trezor | Wallet | 692 | 2,281 |
-| PancakeSwap | DEX / DeFi | 627 | 981 |
-| Kraken | Exchange | 584 | 769 |
 
 All brands: [`data/counts/2026-12-17.csv`](data/counts/2026-12-17.csv)
 <!-- table:end -->
@@ -99,10 +107,10 @@ A high number does **not** mean a brand is unsafe. It means scammers use its nam
 ## What counts as official
 
 <!-- brands:start -->
-33 brands, 42 confirmed domains, 10 waiting for better evidence.
+**132 brands** (51 exchanges, 24 wallets, 33 DeFi protocols, 9 networks, 15 services), 191 confirmed domains, 38 not confirmed.
 <!-- brands:end -->
 
-A domain gets in only with evidence that **the domain itself does not control**: an app store listing, a company registry, DefiLlama, Wikidata, or a link from a domain already confirmed. Redirecting to the real site does not count, because anyone can register a name and do that.
+A domain gets in only with evidence that **the domain itself does not control**: one strong piece (App Store listing, verified GitHub organization, company registry, register of authorised firms) or two weaker ones from different sources. Redirecting to the real site does not count, because anyone can register a name and do that. The full rule is in [CONTRIBUTING.md](CONTRIBUTING.md), and `scripts/evidence.py` goes back to every source to check it.
 
 Being here means we checked the address on that date. It is not a recommendation to use the service.
 
@@ -111,10 +119,10 @@ Being here means we checked the address on that date. It is not a recommendation
 You do not need to write code. Good first contributions:
 
 <!-- pending:start -->
-Find independent evidence for one of these 10 domains: `binance.org`, `bitso.com.br`, `bitpreco.com`, `curve.fi`, `exodus.io`, `hyperfoundation.org`, `mercadobitcoin.net`, `mb.com.br`, `mexc.co`, `novadax.com`.
+Find independent evidence for one of these 27 domains: `balancer.finance`, `binance.org`, `bnbchain.org`, `bitso.com.br`, `bitpreco.com`, `bybit.kz`, `blockscan.com`, `etherscan.com`, `exodus.io`, `gate.io`, `gatedex.com`, `gmtrade.xyz` and 15 more in [`data/brands.json`](data/brands.json).
 <!-- pending:end -->
 
-Adding a brand takes one entry in [`data/brands.json`](data/brands.json). Exchanges and wallets from Asia, Africa and Europe are the biggest gap. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
+Adding a brand takes one entry in [`data/brands.json`](data/brands.json). Regional exchanges and wallets are the biggest gap. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Using the index somewhere? Open a pull request and add it here.
 

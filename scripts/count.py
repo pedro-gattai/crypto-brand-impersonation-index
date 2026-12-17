@@ -23,6 +23,8 @@ def count(brands, lists, icann, private):
         return {registered_domain(host_of(e), icann) for e in entries if not shared_host(host_of(e), private)}
 
     for b in brands:
+        if b.get("count", {}).get("status") == "not_counted":
+            continue
         found = matches(b, everything)
         union |= found
         by_type[b["type"]] |= found
@@ -31,6 +33,7 @@ def count(brands, lists, icann, private):
             "registered_domains": len(domains(found)), "addresses": len(found),
             "on_shared_hosting": sum(1 for e in found if shared_host(host_of(e), private)),
             "in_scamsniffer": len(found & lists["scamsniffer"]), "in_metamask": len(found & lists["metamask"]),
+            "count_status": b["count"]["status"],
         })
     rows.sort(key=lambda r: (-r["registered_domains"], r["brand_id"]))
     dom = domains(union)

@@ -7,6 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import build  # noqa: E402
+import evidence  # noqa: E402
 import index_lib as lib  # noqa: E402
 from count import count  # noqa: E402
 from validate import check  # noqa: E402
@@ -85,13 +86,61 @@ class Validation(unittest.TestCase):
         def add(domain, evidence):
             return lambda b: b[0]["official_domains"].append(
                 {"domain": domain, "verified_on": "2026-12-17", "evidence": evidence})
-        good = [{"type": "wikidata", "ref": "Q1"}]
+        good = [{"type": "app_store", "ref": "https://apps.apple.com/us/app/id1"}]
+        self.assertFalse(self.broken(add("new-brand.example", good)), "the same entry is fine with strong evidence")
+        self.assertTrue(self.broken(add("fake.example", [{"type": "wikidata", "ref": "Q1"}])), "one community source")
+        self.assertTrue(self.broken(add("fake.example", [{"type": "wikidata", "ref": "Q1"}, {"type": "wikidata", "ref": "Q2"}])), "same source twice")
+        self.assertFalse(self.broken(add("new-brand.example", [{"type": "wikidata", "ref": "Q1"}, {"type": "defillama", "ref": "x"}])), "two sources")
+        self.assertTrue(self.broken(add("fake.example", [{"type": "linked_from", "ref": "https://other-fake.example/"}])), "link from a stranger")
+        self.assertTrue(self.broken(add("fake.example", [{"type": "app_store", "ref": "Some Company"}])), "app without id")
+
+        def peer(*urls):
+            return [{"type": "referenced_by", "ref": u} for u in urls]
+        self.assertFalse(self.broken(add("new-brand.example", peer("https://support.metamask.io/x", "https://www.okx.com/y"))), "two brands")
+        self.assertTrue(self.broken(add("fake.example", peer("https://support.metamask.io/x"))), "one brand only")
+        self.assertTrue(self.broken(add("fake.example", peer("https://support.metamask.io/x", "https://metamask.com/y"))), "the same brand twice")
+        self.assertTrue(self.broken(add("fake.example", peer("https://fake.example/", "https://other-fake.example/"))), "strangers")
         self.assertTrue(self.broken(add("fake.example", [])), "no evidence")
         self.assertTrue(self.broken(add("fake.example", [{"type": "redirects_to", "ref": "x"}])), "redirect")
         self.assertTrue(self.broken(add("fake.example", [{"type": "linked_from", "ref": "https://fake.example/"}])), "self link")
         self.assertTrue(self.broken(add("bіnance.com", good)), "Cyrillic letter")
         self.assertTrue(self.broken(add("fake.gitbook.io", good)), "shared hosting")
         self.assertTrue(self.broken(add(self.brands[1]["official_domains"][0]["domain"], good)), "domain of another brand")
+
+
+class EvidenceCheck(unittest.TestCase):
+    """The checker reads sources as data. These use fake answers, no network."""
+
+    def answer(self, kind, domain, ref, body, extra=None, final=None):
+        original = evidence.get
+        evidence.get = lambda url: (final or url, body if isinstance(body, str) else json.dumps(body))
+        try:
+            return evidence.CHECKS[kind](domain, ref, extra or {})[0]
+        finally:
+            evidence.get = original
+
+    def test_github_needs_the_verified_flag_and_the_same_domain(self):
+        org = "https://github.com/x"
+        self.assertTrue(self.answer("github_verified", "uniswap.org", org, {"is_verified": True, "blog": "https://uniswap.org"}))
+        self.assertFalse(self.answer("github_verified", "uniswap.org", org, {"is_verified": False, "blog": "https://uniswap.org"}))
+        self.assertFalse(self.answer("github_verified", "uniswap.org", org, {"is_verified": True, "blog": "https://uniswap.org.example.top"}))
+
+    def test_app_store_uses_the_seller_website(self):
+        ref = "https://apps.apple.com/us/app/id1"
+        self.assertTrue(self.answer("app_store", "phantom.com", ref, {"results": [{"sellerUrl": "https://www.phantom.com/x"}]}))
+        self.assertFalse(self.answer("app_store", "phantom.com", ref, {"results": [{"sellerUrl": "https://phantom.com.example"}]}))
+        self.assertFalse(self.answer("app_store", "phantom.com", ref, {"results": []}))
+
+    def test_link_must_be_the_whole_domain(self):
+        page = "https://example.com/"
+        self.assertTrue(self.answer("linked_from", "1inch.io", page, '<a href="https://app.1inch.io/x">'))
+        self.assertFalse(self.answer("linked_from", "1inch.io", page, '<a href="https://1inch.io.example.top/">'))
+        self.assertFalse(self.answer("linked_from", "1inch.io", page, '<a href="https://fake-1inch.io/">'))
+        self.assertFalse(self.answer("linked_from", "1inch.io", page, "<p>Beware of fakes such as 1inch.io</p>"))
+
+    def test_redirect_is_read_at_the_end(self):
+        self.assertTrue(self.answer("redirected_from", "pancake.xyz", "pancakeswap.finance", "", final="https://pancake.xyz/"))
+        self.assertFalse(self.answer("redirected_from", "pancake.xyz", "pancakeswap.finance", "", final="https://example.top/"))
 
 
 class Outputs(unittest.TestCase):
