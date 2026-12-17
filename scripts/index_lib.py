@@ -130,7 +130,7 @@ def shared_host(host, private):
 
 def matches(brand, entries):
     """Entries that use the brand name and are not on a domain the brand is known or thought to own."""
-    rule = brand["match"]
+    rule = brand.get("match") or {"pattern": r"(?!)"}
     yes = re.compile(rule["pattern"])
     needs = re.compile(rule["requires"]) if rule.get("requires") else None
     no = re.compile(rule["excludes"]) if rule.get("excludes") else None

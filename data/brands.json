@@ -12,8 +12,16 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1546049391"
+            },
+            {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/1inch"
             }
           ]
         },
@@ -24,12 +32,36 @@
             {
               "type": "linked_from",
               "ref": "https://1inch.com/"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q111449518"
+            }
+          ]
+        },
+        {
+          "domain": "1inch.network",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://1inch.com/"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/1inch"
             }
           ]
         }
       ],
       "match": {
         "pattern": "1[-_.]?inch"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -43,6 +75,223 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id6754045087"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/aave"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q125457725"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "aave",
+        "excludes": "gotch"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "aerodrome",
+      "name": "Aerodrome (now Aero)",
+      "type": "defi",
+      "region": "global",
+      "status": "renamed",
+      "notes": "Merged with Velodrome and renamed Aero in October 2026.",
+      "official_domains": [
+        {
+          "domain": "aero.xyz",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "esma_whitepaper",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/aero"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "aerodrome.finance",
+          "why": "former main site; hijacked in November 2023 and November 2025, and the brand moved to aero.xyz in October 2026"
+        },
+        {
+          "domain": "velodrome.finance",
+          "why": "site of a protocol merged into Aero in October 2026; hijacked in November 2023 and November 2025, and on one public phishing list"
+        }
+      ],
+      "match": {
+        "pattern": "aerodrome|aer0drome|(^|[./-])aero[-.](xyz|finance|claim|airdrop|swap|dex|token|migrat)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "arbitrum",
+      "name": "Arbitrum",
+      "type": "network",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "arbitrum.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/arbitrum"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q111446147"
+            },
+            {
+              "type": "linked_from",
+              "ref": "https://arbitrum.foundation/"
+            }
+          ]
+        },
+        {
+          "domain": "arbitrum.foundation",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://docs.arbitrum.io/"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/arbitrum"
+            }
+          ]
+        },
+        {
+          "domain": "offchainlabs.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://docs.arbitrum.io/"
+            }
+          ]
+        },
+        {
+          "domain": "offchain.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "redirected_from",
+              "ref": "offchainlabs.com"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "arbitrum|arb1trum"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "aster",
+      "name": "Aster",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "asterdex.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/aster-2"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "asterdexcorp.com",
+          "why": "documentation domain registered in March 2026; too recent to confirm"
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])aster([./-]|$|dex|drop|claim|fi|swap|chain|token|perp|pro|stage|bonus|airdrop|reward|vote|check)|asterus"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "atomicwallet",
+      "name": "Atomic Wallet",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "atomicwallet.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/Atomicwallet"
+            },
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1478257827"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q88073471"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/atomic-wallet-coin"
+            },
+            {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
             }
@@ -50,8 +299,142 @@
         }
       ],
       "match": {
-        "pattern": "aave",
-        "excludes": "gotchi"
+        "pattern": "atomic[-_.]?w[a-z]*l|(wallet|wallat|walet)[-_.]?atomic"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 34,
+        "used_name": 34,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "backpack",
+      "name": "Backpack",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "backpack.exchange",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/backpack-exchange"
+            },
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id6445964121"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/exchanges/backpack_exchange"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        },
+        {
+          "domain": "backpack.app",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://backpack.exchange/official-links"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])backpack([./-]|$|wallet|exchange|app|drop|claim|xyz)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "balancer",
+      "name": "Balancer",
+      "type": "defi",
+      "region": "global",
+      "status": "closed",
+      "notes": "Winding down since September 2026, withdrawals only.",
+      "official_domains": [
+        {
+          "domain": "balancer.fi",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "registry_holder",
+              "ref": "https://rdap.fi/rdap/rdap/domain/balancer.fi",
+              "holder": "Balancer OpCo Limited"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q137527490"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "balancer.finance",
+          "why": "former domain; CoinGecko still lists it and it redirects to balancer.fi, but no second independent source was found"
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])balancer",
+        "excludes": "balancercode|crypto-balancer|bit-balancer|west-balancer|load"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "berachain",
+      "name": "Berachain",
+      "type": "network",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "berachain.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/berachain"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/berachain-bera"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "bera-?chain|(^|[./-])bera([./-]|$|drop|claim|foundation|fi)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -65,12 +448,16 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
-              "type": "defillama",
-              "ref": "https://api.llama.fi/protocols"
+              "type": "app_store",
+              "ref": "https://apps.apple.com/br/app/id1436799971"
             },
             {
-              "type": "app_store",
-              "ref": "Binance Switzerland AG"
+              "type": "github_verified",
+              "ref": "https://github.com/binance"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
             }
           ]
         },
@@ -80,17 +467,7 @@
           "evidence": [
             {
               "type": "app_store",
-              "ref": "BAM TECHNOLOGY SERVICES INC"
-            }
-          ]
-        },
-        {
-          "domain": "bnbchain.org",
-          "verified_on": "2026-12-17",
-          "evidence": [
-            {
-              "type": "defillama",
-              "ref": "https://api.llama.fi/protocols"
+              "ref": "https://apps.apple.com/us/app/id1492670702"
             }
           ]
         }
@@ -98,11 +475,62 @@
       "unconfirmed_domains": [
         {
           "domain": "binance.org",
-          "why": "redirects to bnbchain.org; nothing found that points back to it"
+          "why": "redirects to bnbchain.org; the only official link found is a 2022 blog post"
+        },
+        {
+          "domain": "bnbchain.org",
+          "why": "only DefiLlama was found; the brand's GitHub organization is not verified and no page of another brand links to it"
         }
       ],
       "match": {
         "pattern": "binance"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "bingx",
+      "name": "BingX",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "bingx.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/exchanges/bingx"
+            }
+          ]
+        },
+        {
+          "domain": "bingx.eu",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "bing-?x"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 26,
+        "used_name": 26,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -117,7 +545,7 @@
           "evidence": [
             {
               "type": "app_store",
-              "ref": "Bipa Intermediacao de Ativos Digitais"
+              "ref": "https://apps.apple.com/br/app/id1516842324"
             }
           ]
         },
@@ -127,13 +555,86 @@
           "evidence": [
             {
               "type": "registry_holder",
-              "ref": "https://rdap.registro.br/domain/bipa.com.br"
+              "ref": "https://rdap.registro.br/domain/bipa.com.br",
+              "holder": "BIPA"
             }
           ]
         }
       ],
       "match": {
         "pattern": "(^|[.-])bipa([.-]|$)"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 0,
+        "used_name": 0,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "bitfinex",
+      "name": "Bitfinex",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "bitfinex.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1436383182"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q29647473"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "bitfin[ei]x"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 49,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "bitflyer",
+      "name": "bitFlyer",
+      "type": "exchange",
+      "region": "apac",
+      "official_domains": [
+        {
+          "domain": "bitflyer.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q28688900"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "bitflyer"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 24,
+        "used_name": 24,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -147,6 +648,67 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/gb/app/id1442778704"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q138641419"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "bitget.site",
+          "why": "regional mirror named on the official home page; mirrors change often"
+        },
+        {
+          "domain": "bitgetapp.com",
+          "why": "regional mirror named on the official home page; mirrors change often"
+        },
+        {
+          "domain": "bitgetapps.com",
+          "why": "regional mirror named on the official home page; mirrors change often"
+        }
+      ],
+      "match": {
+        "pattern": "bitget"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "bithumb",
+      "name": "Bithumb",
+      "type": "exchange",
+      "region": "apac",
+      "official_domains": [
+        {
+          "domain": "bithumb.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/kr/app/id1299421592"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/bithumb-official"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q55730566"
+            },
+            {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
             }
@@ -154,7 +716,120 @@
         }
       ],
       "match": {
-        "pattern": "bitget"
+        "pattern": "bithumb"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 13,
+        "used_name": 13,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "bitkub",
+      "name": "Bitkub",
+      "type": "exchange",
+      "region": "apac",
+      "official_domains": [
+        {
+          "domain": "bitkub.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/th/app/id1437814700"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q57661897"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "bitkub"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "bitmart",
+      "name": "BitMart",
+      "type": "exchange",
+      "region": "global",
+      "status": "closed",
+      "notes": "Closing: trading ended on 2026-08-26 and the platform ends on 2027-01-31.",
+      "official_domains": [
+        {
+          "domain": "bitmart.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1396382871"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q116859241"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "bit-?mart"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 38,
+        "used_name": 38,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "bitpanda",
+      "name": "Bitpanda",
+      "type": "exchange",
+      "region": "emea",
+      "official_domains": [
+        {
+          "domain": "bitpanda.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/at/app/id1449018960"
+            },
+            {
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q109391386"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "bit-?panda"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 20,
+        "used_name": 20,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -169,7 +844,11 @@
           "evidence": [
             {
               "type": "app_store",
-              "ref": "T&S Tech, S.A.P.I. de C.V."
+              "ref": "https://apps.apple.com/mx/app/id1539469172"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q76761850"
             }
           ]
         }
@@ -177,11 +856,103 @@
       "unconfirmed_domains": [
         {
           "domain": "bitso.com.br",
-          "why": "redirects to bitso.com; registry holder is a privacy service"
+          "why": "redirects to bitso.com; the .br registry shows a privacy service as holder, and no Bitso page pointing to it was found"
         }
       ],
       "match": {
         "pattern": "(^|[.-])bitso([.-]|$)"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 6,
+        "used_name": 6,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "bitstamp",
+      "name": "Bitstamp",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "bitstamp.net",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1406825640"
+            },
+            {
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            },
+            {
+              "type": "regulator",
+              "ref": "https://eservices.mas.gov.sg/fid/institution/detail/254459-BITSTAMP-ASIA-PTE-LTD"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q16971589"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "bitstamp"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 43,
+        "used_name": 43,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "bitvavo",
+      "name": "Bitvavo",
+      "type": "exchange",
+      "region": "emea",
+      "official_domains": [
+        {
+          "domain": "bitvavo.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/nl/app/id1483903423"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/bitvavo"
+            },
+            {
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q133040428"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "bitvavo"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 21,
+        "used_name": 21,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -189,6 +960,8 @@
       "name": "Bity",
       "type": "exchange",
       "region": "latam",
+      "status": "closed",
+      "notes": "Formerly BitPreço. The exchange closed in November 2026.",
       "official_domains": [
         {
           "domain": "bity.com.br",
@@ -196,7 +969,18 @@
           "evidence": [
             {
               "type": "registry_holder",
-              "ref": "https://rdap.registro.br/domain/bity.com.br"
+              "ref": "https://rdap.registro.br/domain/bity.com.br",
+              "holder": "CBTC SERVICOS DIGITAIS LTDA"
+            }
+          ]
+        },
+        {
+          "domain": "bitypreco.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://www.bity.com.br/encerramento/"
             }
           ]
         }
@@ -204,13 +988,110 @@
       "unconfirmed_domains": [
         {
           "domain": "bitpreco.com",
-          "why": "redirects to bity.com.br; no independent source found"
+          "why": "redirects to bity.com.br. Bity's post 'Bitpreco.com agora e Bitypreco.com' exists in search results, but its address now redirects to the closure notice, so the proof cannot be re-checked"
         }
       ],
       "match": {
         "pattern": "(^|[.-])(bitpreco|bity)([.-]|$)"
       },
-      "notes": "Formerly BitPreço. The exchange announced its closure; kept because old names are often reused in scams."
+      "count": {
+        "status": "small_sample",
+        "read": 0,
+        "used_name": 0,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "bluewallet",
+      "name": "BlueWallet",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "bluewallet.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1376878040"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "blue-?wallet"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 17,
+        "used_name": 17,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "blur",
+      "name": "Blur",
+      "type": "service",
+      "region": "global",
+      "status": "closed",
+      "notes": "The site closed on 2026-11-12. Withdrawals were still open.",
+      "official_domains": [
+        {
+          "domain": "blur.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/blur"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])blur",
+        "excludes": "blurry|blur(red|b)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "btcturk",
+      "name": "BtcTurk",
+      "type": "exchange",
+      "region": "emea",
+      "official_domains": [
+        {
+          "domain": "btcturk.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/tr/app/id1471639720"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q104161917"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "btc-?turk"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 1,
+        "used_name": 1,
+        "read_on": "2026-12-17"
+      }
     },
     {
       "id": "bybit",
@@ -223,14 +1104,171 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "github_verified",
+              "ref": "https://github.com/bybit-exchange"
+            },
+            {
+              "type": "linked_from",
+              "ref": "https://www.bybit.eu/"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q109424729"
+            },
+            {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        },
+        {
+          "domain": "bybit.eu",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            }
+          ]
+        },
+        {
+          "domain": "bybit.tr",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/tr/app/id1530697327"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "bybit.kz",
+          "why": "regional site; the official page that lists it could not be read by a script"
+        }
+      ],
+      "match": {
+        "pattern": "bybit(?!coin)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "changelly",
+      "name": "Changelly",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "changelly.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1435140380"
             }
           ]
         }
       ],
       "match": {
-        "pattern": "bybit"
+        "pattern": "changelly"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "changenow",
+      "name": "ChangeNOW",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "changenow.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1518003605"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "change-?now",
+        "excludes": "(^|\\.)change-now\\.(is|sbs|in)$"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "circle",
+      "name": "Circle (USDC)",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "circle.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/circlefin"
+            },
+            {
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/usd-coin"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q17007851"
+            }
+          ]
+        },
+        {
+          "domain": "usdc.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://www.circle.com/usdc"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q100781882"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])circle(s?-?(usdc?|eurc|arc|mint|reserve|reward|airdrop|claim|stable|wallet|pay|fi|finance|swap|coin|bridge|cctp|event|bonus|token|crypto|drop|live|app\\.)|\\.(finance|claims|money|cash|tech|com[-.]))|(usdc?|eurc|claims?|rewards?|airdrops?|crypto|app|arc|mint|stablecoin|get|event|drop)[-.]circle([./-]|$)",
+        "excludes": "om-circle|banking|healing|coins\\b|circlecoin|izmir"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -244,12 +1282,16 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
-              "type": "defillama",
-              "ref": "https://api.llama.fi/protocols"
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id886427730"
             },
             {
-              "type": "app_store",
-              "ref": "Coinbase, Inc."
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
             }
           ]
         },
@@ -260,12 +1302,125 @@
             {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q135337980"
             }
           ]
         }
       ],
       "match": {
         "pattern": "coin[-_.]?base"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "coincheck",
+      "name": "Coincheck",
+      "type": "exchange",
+      "region": "apac",
+      "official_domains": [
+        {
+          "domain": "coincheck.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/jp/app/id957130004"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/coincheckjp"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q23680142"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z])coincheck(?!er)"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 17,
+        "used_name": 17,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "coindcx",
+      "name": "CoinDCX",
+      "type": "exchange",
+      "region": "apac",
+      "official_domains": [
+        {
+          "domain": "coindcx.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/in/app/id1517787269"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "coindcx"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 6,
+        "used_name": 6,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "coinex",
+      "name": "CoinEx",
+      "type": "exchange",
+      "region": "global",
+      "status": "closed",
+      "notes": "Closing: trading ended on 2026-09-29 and withdrawals end on 2026-12-22.",
+      "official_domains": [
+        {
+          "domain": "coinex.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/tr/app/id1626447428"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q137109956"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])coinex([./-]|\\d|$|pro|global|app|wallet|exchange|login)"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 7,
+        "used_name": 7,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -273,6 +1428,8 @@
       "name": "Coinext",
       "type": "exchange",
       "region": "latam",
+      "status": "closed",
+      "notes": "The exchange closed. 'coinext' is also used as short for 'coin extension' in pages that imitate Coinbase, so the rule is strict.",
       "official_domains": [
         {
           "domain": "coinext.com.br",
@@ -280,20 +1437,174 @@
           "evidence": [
             {
               "type": "registry_holder",
-              "ref": "https://rdap.registro.br/domain/coinext.com.br"
+              "ref": "https://rdap.registro.br/domain/coinext.com.br",
+              "holder": "COINEXT"
             },
             {
               "type": "app_store",
-              "ref": "Coinext Servicos Digitais Ltda."
+              "ref": "https://apps.apple.com/br/app/id1448731340"
             }
           ]
         }
       ],
       "match": {
         "pattern": "(^|[./-])coinext([./-]|$)",
-        "excludes": "base|apps-|-u/|-en/"
+        "excludes": "base|apps|web-|-u/|-en/"
       },
-      "notes": "'coinext' is also used as short for 'coin extension' in pages that imitate Coinbase, so the rule is strict."
+      "count": {
+        "status": "small_sample",
+        "read": 0,
+        "used_name": 0,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "coingecko",
+      "name": "CoinGecko",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "coingecko.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1390323960"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q118759101"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "coin-?gecko"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "coinmarketcap",
+      "name": "CoinMarketCap",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "coinmarketcap.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1282107098"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q56251056"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "coin-?market-?cap"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "compound",
+      "name": "Compound",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "compound.xyz",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/compound-governance-token"
+            }
+          ]
+        },
+        {
+          "domain": "compound.finance",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://www.compound.xyz/"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])compound",
+        "requires": "finance|protocol|dao|app[-.]|-app|claim|vote|gov|dashboard|defi|rwa|usdc|comp-|lend|airdrop|reward|labs|v[23]|event|distribut|compound\\.",
+        "excludes": "compounding|compoundmeta|compoundtrade|compound\\d[a-z]|compound\\.(holdings|investments)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 48,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "cryptocom",
+      "name": "Crypto.com",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "crypto.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1262148500"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/crypto-com"
+            },
+            {
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q105659003"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./])crypto[-_]?com(?=[./-]|$|login|ultlogin|app|wallet|exchange|card)|(^|[./])crypto\\.com[-.]"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 18,
+        "used_name": 18,
+        "read_on": "2026-12-17"
+      }
     },
     {
       "id": "curve",
@@ -306,8 +1617,20 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "redirected_from",
+              "ref": "curve.fi"
+            },
+            {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/curve-dao-token"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q141952347"
             }
           ]
         }
@@ -315,13 +1638,455 @@
       "unconfirmed_domains": [
         {
           "domain": "curve.fi",
-          "why": "redirects to curve.finance; nothing on curve.finance points back to it"
+          "why": "former main domain, hijacked in May 2025; the Finnish registry shows Swiss Stake AG, but holders type their own name there"
         }
       ],
       "match": {
         "pattern": "curve",
         "requires": "curve[-_.]?(fi|f1|finan|fl|fin|dao|lp|swap|dex|web3|crv|claim|reward|drop|eth|usd)|(claim|vote|voting|gov|governance|propose|proposal|app|drops?|airdrop|stake)[-_.]?curve",
         "excludes": "ember|liquidcurve|crosscurve|curved|curves\\d|s-curve|learning"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "debank",
+      "name": "DeBank",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "debank.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/DeBankDeFi"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])de-?bank"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "deribit",
+      "name": "Deribit",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "deribit.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/nl/app/id1293674041"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "deribit"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 41,
+        "used_name": 41,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "dexscreener",
+      "name": "DEX Screener",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "dexscreener.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1631840457"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/dexscreener"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "dex-?screener"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "dydx",
+      "name": "dYdX",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "dydx.trade",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/dydx-chain"
+            }
+          ]
+        },
+        {
+          "domain": "dydx.xyz",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://help.dydx.trade/en/"
+            }
+          ]
+        },
+        {
+          "domain": "dydx.foundation",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://www.dydx.xyz/"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/dydx-chain"
+            }
+          ]
+        },
+        {
+          "domain": "dydx.exchange",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://www.dydx.xyz/"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "dydx"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "eigencloud",
+      "name": "EigenCloud (formerly EigenLayer)",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "eigencloud.xyz",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://eigenfoundation.org/"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/eigenlayer"
+            }
+          ]
+        },
+        {
+          "domain": "eigenlayer.xyz",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://blog.eigenfoundation.org/claims-s1-p2/"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/eigenlayer"
+            }
+          ]
+        },
+        {
+          "domain": "eigenfoundation.org",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/eigenfoundation"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/eigenlayer"
+            }
+          ]
+        },
+        {
+          "domain": "eigenlabs.org",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://www.eigencloud.xyz/"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "eigen-?(layer|cloud|foundation|lay|da\\b|drop|claim)|(^|[./-])eigen([./-]|$)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "electrum",
+      "name": "Electrum",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "electrum.org",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q37307759"
+            },
+            {
+              "type": "referenced_by",
+              "ref": "https://trezor.io/learn/a/electrum-and-trezor"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "electrum",
+        "excludes": "electrum-?(abc|firo|lcc|neurai|ppc|rvn|strat|vertcoin|vtc|zcl|zclassic|ltc|doge|dash|grs|btg|bch|nmc|mona|cash)"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 24,
+        "used_name": 24,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "ellipal",
+      "name": "ELLIPAL",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "ellipal.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1426179665"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "ellipal"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 41,
+        "used_name": 41,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "ethena",
+      "name": "Ethena",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "ethena.fi",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "registry_holder",
+              "ref": "https://rdap.fi/rdap/rdap/domain/ethena.fi",
+              "holder": "Ethena Labs"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/ethena"
+            }
+          ]
+        },
+        {
+          "domain": "usdtb.money",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/usdtb"
+            }
+          ]
+        },
+        {
+          "domain": "ethenafoundation.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "esma_whitepaper",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv"
+            },
+            {
+              "type": "linked_from",
+              "ref": "https://ethena.fi/"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z])ethena"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "etherfi",
+      "name": "ether.fi",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "ether.fi",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id6670338367"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/ether-fi"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "ether-?fi(?!nance|x|n)|ether\\.fi[-.]",
+        "excludes": "tether-?fi"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "etherscan",
+      "name": "Etherscan",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "etherscan.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "referenced_by",
+              "ref": "https://docs.uniswap.org/contracts/v4/deployments"
+            },
+            {
+              "type": "referenced_by",
+              "ref": "https://docs.morpho.org/get-started/resources/addresses/"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "blockscan.com",
+          "why": "sister site: etherscan.io links to it and its footer says it is made by the team behind Etherscan. Depends on etherscan.io being confirmed"
+        },
+        {
+          "domain": "etherscan.com",
+          "why": "etherscan.io links to info.etherscan.com and goto.etherscan.com, so it would be confirmed as soon as etherscan.io is. Registered in 2012"
+        }
+      ],
+      "match": {
+        "pattern": "etherscan",
+        "excludes": "tetherscan|etherscanner"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -335,12 +2100,20 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
-              "type": "defillama",
-              "ref": "https://api.llama.fi/protocols"
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1414384820"
             },
             {
-              "type": "app_store",
-              "ref": "Exodus Movement Inc"
+              "type": "github_verified",
+              "ref": "https://github.com/ExodusMovement"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q135796419"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
             }
           ]
         }
@@ -348,13 +2121,19 @@
       "unconfirmed_domains": [
         {
           "domain": "exodus.io",
-          "why": "redirects to exodus.com; nothing on exodus.com points back to it"
+          "why": "an Exodus help page names it as one of its domains, but without a link"
         }
       ],
       "match": {
         "pattern": "exodus",
         "requires": "wal|wlt|live|app|web3|claim|airdrop|login|logn|log-in|signin|sso|auth|support|help|secur|verif|official|connect|download|extens|recover|restore|start|update|account|stake|staking|swap|token|reward|desktop|revoke|bonus|webexodus|exodus-?(io|com|movement)|(en|eng|us)-?exodus|cdn",
         "excludes": "ebook|church|book\\b"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -369,11 +2148,12 @@
           "evidence": [
             {
               "type": "registry_holder",
-              "ref": "https://rdap.registro.br/domain/foxbit.com.br"
+              "ref": "https://rdap.registro.br/domain/foxbit.com.br",
+              "holder": "FoxBit"
             },
             {
               "type": "app_store",
-              "ref": "Foxbit Servicos Digitais SA"
+              "ref": "https://apps.apple.com/br/app/id1435319194"
             }
           ]
         },
@@ -390,6 +2170,206 @@
       ],
       "match": {
         "pattern": "(^|[^a-z])foxbit"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 2,
+        "used_name": 2,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "gate",
+      "name": "Gate",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "gate.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1294998195"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/gate"
+            },
+            {
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q120069033"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "gate.io",
+          "why": "former main domain; Gate announced the move to gate.com in a post that names it without a link"
+        },
+        {
+          "domain": "gatedex.com",
+          "why": "only one supporting source: the DefiLlama entry 'gate-perp' uses https://www.gatedex.com"
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z-])gate[-_.]?io|(^|[./-])(web3|app|login|www|wallet|cn|vip|pro|my|m|h5|api|global|official|download|airdrop|claim)[-.]gate[-_.]?io|(^|[./-])gate[-_.]?(exchange|wallet|web3|global|login|crypto(?!list))|(^|[./-])gate\\.com[-.]|(^|\\.)(rw|vv|web3|app|cn|vip|my|www|io|pro|okx|binance|htx|huobi)-gate\\.(com\\.cn|cn)$"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "type": "exchange",
+      "region": "na",
+      "official_domains": [
+        {
+          "domain": "gemini.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1408914447"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/gemini"
+            },
+            {
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            },
+            {
+              "type": "regulator",
+              "ref": "https://eservices.mas.gov.sg/fid/institution/detail/430098-GEMINI-DIGITAL-PAYMENTS-SINGAPORE-PTE-LTD"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q22908594"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./])\\d{3,}-?gemini\\.com$|gemini-?(earn|claim|exchange|login|signin|account|crypto|wallet|withdraw|credit|support|help|verif|secur)|(earn|claim|login|auth|support|secure|verify|withdraw|account|trade)s?-?gemini|(^|[./-])gusd([./-]|$)",
+        "excludes": "google|openai"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "gmx",
+      "name": "GMX",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "gmx.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/gmx"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "gmtrade.xyz",
+          "why": "DefiLlama lists it as GMX Solana, but no link was seen on the gmx.io pages read and the CoinGecko page of GMX does not list it; may be a separate team"
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])gmx[-_.]?(io|swap|app|dex|fi|claim|exchange|trade|v2|airdrop|reward|eth|arb|protocol|dao|stake|event|bonus|token|defi|finance|web3)|(claim|app|stake|swap|trade|vote|reward|airdrop|event|arbitrum|get|v2)[-_.]?gmx|(^|[./-])gmx\\.(?!net|com|de|at|ch)[a-z]+$"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "htx",
+      "name": "HTX (formerly Huobi)",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "htx.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/htx-exchange"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q19892740"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        },
+        {
+          "domain": "huobi.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://www.htx.com/support/44951777947302/"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q19892740"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "huobi.pro",
+          "why": "former address of HTX; it shows no site today"
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z0-9])htx([^a-z0-9]|$)|huobi|(^|[./-])htx(global|exchange|login|wallet|pro|dao|web3|app)",
+        "excludes": "kidsync"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 48,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -405,18 +2385,139 @@
             {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/hyperliquid"
+            }
+          ]
+        },
+        {
+          "domain": "hyperfoundation.org",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://hyperliquid.xyz/about"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/hyperliquid"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "hyper[-_.]?liquid"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "imtoken",
+      "name": "imToken",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "token.im",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1384798940"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/consenlabs"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z])im-?token(?!s-)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "indodax",
+      "name": "Indodax",
+      "type": "exchange",
+      "region": "apac",
+      "official_domains": [
+        {
+          "domain": "indodax.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/id/app/id1349104693"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q60642704"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "indodax"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 6,
+        "used_name": 6,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "jito",
+      "name": "Jito",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "jito.network",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/jito-governance-token"
             }
           ]
         }
       ],
       "unconfirmed_domains": [
         {
-          "domain": "hyperfoundation.org",
-          "why": "presents itself as the Hyper Foundation; no link found on hyperliquid.xyz"
+          "domain": "jtx.trade",
+          "why": "trading platform JTX by Jito Labs, public since 2026-07-21; CoinGecko lists it on the JTO page and the press names it, but jito.network blocks automated reading and no second accepted source was found"
         }
       ],
       "match": {
-        "pattern": "hyper[-_.]?liquid"
+        "pattern": "(^|[./-])jito"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -430,6 +2531,14 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "github_verified",
+              "ref": "https://github.com/jup-ag"
+            },
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id6484069059"
+            },
+            {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
             }
@@ -440,6 +2549,103 @@
         "pattern": "jupiter",
         "requires": "wal|wlt|live|app|web3|claim|airdrop|login|logn|log-in|signin|sso|auth|support|help|secur|verif|official|connect|download|extens|recover|restore|start|update|account|stake|staking|swap|token|reward|desktop|revoke|bonus|drop|\\bag\\b|exchange|station|dex|trade|lend|vote|dao|perp|sol|launch",
         "excludes": "spacequest|octupus|platform|case|florida|hospital|inlet|planet|optic|jupyter"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 48,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "kamino",
+      "name": "Kamino",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "kamino.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/kamino"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "kamino.finance",
+          "why": "former main domain, used until the December 2025 rebrand; it and its app. and docs. subdomains redirect to kamino.com, but kamino.com blocks automated reading, so no page that points back was seen"
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])kamino"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "kelp",
+      "name": "Kelp DAO",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "kerneldao.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "esma_whitepaper",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/kernel-2"
+            }
+          ]
+        },
+        {
+          "domain": "kelpdao.xyz",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://kerneldao.com/kelp/"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/kelp-dao-restaked-eth"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])kelp",
+        "requires": "dao|lab|eth|restake|stake|claim|airdrop|drop|reward|vote|gov|app|allocat|eligib|proposal|multiplier|points|token|regist|season|fi\\b|finance|foundation|kelp\\."
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -458,14 +2664,20 @@
             },
             {
               "type": "app_store",
-              "ref": "Payward, Inc."
+              "ref": "https://apps.apple.com/us/app/id1481947260"
             }
           ]
         }
       ],
       "match": {
-        "pattern": "kraken",
-        "excludes": "onion|mirror|ssil|ssyl|zerkal|darknet|darkweb|market(?!s)|consig|whatskraken|thecontrol|diagnos|\\btor\\b|kra\\d|rum|ssylka|vhod|\\.ru\\b|f7n|1893|kraken-?\\d+(at)?\\b|studio|sloot|slot|ssrf|balanced|casino|kraken\\.cool"
+        "pattern": "\\d{3,}-?kraken|(^|[^a-z])kraken([^a-z]|$)|kraken-?(log|sign|auth|wal|pro(?![a-z])|app|exch|support|help|secur|verif|claim|airdrop|account|crypto|coin|trade|trading|invest|web|pay|futur|stak|desk|setup|start|recover|legal|complian|customer|cdn|usd|btc|token|bonus|global|int(?![a-z])|online|portal|service|official|us(?![a-z])|eu(?![a-z])|com(?![a-z])|io(?![a-z]))|(login|support|auth|secure|my|www|help|app|web3|wallet|claim|coinbase|compliance|account|by|user)-?kraken",
+        "excludes": "onion|mirror|ssil|ssyl|zerkal|darknet|darkweb|market(?!s)|consig|whatskraken|thecontrol|diagnos|\\btor\\b|kra\\d|rum|ssylka|vhod|\\.ru\\b|f7n|1893|kraken-?\\d+(at)?\\b|studio|sloot|slot|ssrf|balanced|casino|kraken\\.cool|krakenos|sleeping|kraken\\d[a-z]{5}|the-kraken|norlys|betepg|\\.energy|kraken\\.systems"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 48,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -479,6 +2691,129 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/tr/app/id1378956601"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/Kucoin"
+            },
+            {
+              "type": "redirected_from",
+              "ref": "https://www.kucoin.eu/"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q97572932"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        },
+        {
+          "domain": "kucoin.tr",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/tr/app/id6657982242"
+            },
+            {
+              "type": "linked_from",
+              "ref": "https://www.kucoin.com/"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "kucoin.eu",
+          "why": "the registry delegates it to name servers that do not answer for it, and the service was paused in June 2026"
+        },
+        {
+          "domain": "kucoin.th",
+          "why": "the Thai operator was suspended by the regulator in January 2026"
+        }
+      ],
+      "match": {
+        "pattern": "kucoin",
+        "excludes": "dakucoin"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "layerzero",
+      "name": "LayerZero",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "layerzero.network",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/LayerZero-Labs"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/layerzero"
+            }
+          ]
+        },
+        {
+          "domain": "layerzeroscan.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://layerzero.network/"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "layerzero.foundation",
+          "why": "the ZRO white paper filed by Bitstamp (CSSF, ESMA register) gives it as the issuer website, but no link from layerzero.network was found and the paper was not written by LayerZero"
+        }
+      ],
+      "match": {
+        "pattern": "layer-?zero|layer0"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "lbank",
+      "name": "LBank",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "lbank.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/tr/app/id1437346368"
+            },
+            {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
             }
@@ -486,7 +2821,14 @@
         }
       ],
       "match": {
-        "pattern": "kucoin"
+        "pattern": "(^|[^a-z])lbank",
+        "excludes": "lbanka\\."
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 12,
+        "used_name": 12,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -500,16 +2842,40 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1361671700"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/LedgerHQ"
+            },
+            {
               "type": "wikidata",
               "ref": "https://www.wikidata.org/wiki/Q65770312"
             }
           ]
         }
       ],
+      "unconfirmed_domains": [
+        {
+          "domain": "ledger.fr",
+          "why": "the French registry shows Ledger as holder, but holders type their own name there, and the Ledger page names it without a link"
+        },
+        {
+          "domain": "ledgerwallet.com",
+          "why": "named as an e-mail domain on a Ledger page, without a link"
+        }
+      ],
       "match": {
         "pattern": "ledger",
-        "requires": "(^|[./])(\\d+-?)?ledger\\.|wal|wlt|live|app|web3|claim|airdrop|login|logn|log-in|signin|sso|auth|support|help|secur|verif|official|connect|download|extens|recover|restore|start|update|account|stake|staking|swap|token|reward|desktop|revoke|bonus|nano|stax|hardware|device|ledger-?(com|io)\\b|(^|[./-])(en|us|eu|com|io)-ledger",
-        "excludes": "zenledger|xrp|hyperledger|openledger|general|quantum|qfs|ledger(ly|line|on|x)\\b|city|family|heritage|contracting|minimal|book|kimchi|clear-ledger|split|ale-ledger"
+        "requires": "(^|[./])(\\d+-?)?ledger\\.|wal|wlt|live|web3|claim|airdrop|login|logn|log-in|signin|sso|auth|support|help|secur|verif|official|connect|download|extens|recover|restore|start|update|account|stake|staking|swap|token|reward|desktop|revoke|bonus|ledger-?app|app-?ledger|ledger-?dapp|nano|stax|hardware|device|ledger-?(com|io)\\b|(^|[./-])(en|us|eu|com|io)-ledger",
+        "excludes": "zenledger|xrp|hyperledger|openledger|general|quantum|qfs|ledger(ly|line|on|x)\\b|city|family|heritage|contracting|minimal|book|kimchi|clear-ledger|split|ale-ledger|thrifty|landmark|lesson|ck-ledger|opensledger"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -523,14 +2889,130 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "github_verified",
+              "ref": "https://github.com/lidofinance"
+            },
+            {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/lido-dao"
             }
           ]
         }
       ],
       "match": {
-        "pattern": "lido"
+        "pattern": "(^|[^a-z])lido|(stake|steth|web3|app|claim|fi)lido",
+        "excludes": "lidocain"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "linea",
+      "name": "Linea",
+      "type": "network",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "linea.build",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/linea"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])linea(?!r|s|ment|g)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "luno",
+      "name": "Luno",
+      "type": "exchange",
+      "region": "emea",
+      "official_domains": [
+        {
+          "domain": "luno.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/za/app/id927362479"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q22906784"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])luno([./-]|$|app|wallet|login|crypto|bit)"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 14,
+        "used_name": 14,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "magiceden",
+      "name": "Magic Eden",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "magiceden.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/magiceden"
+            },
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id6478631482"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/magic-eden"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "magic-?eden"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -545,27 +3027,44 @@
           "evidence": [
             {
               "type": "registry_holder",
-              "ref": "https://rdap.registro.br/domain/mercadobitcoin.com.br"
+              "ref": "https://rdap.registro.br/domain/mercadobitcoin.com.br",
+              "holder": "MERCADO BITCOIN SERVICOS DIGITAIS LTDA."
             },
             {
               "type": "app_store",
-              "ref": "Mercado Bitcoin Servicos Digitais"
+              "ref": "https://apps.apple.com/br/app/id1439360986"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q30934970"
+            }
+          ]
+        },
+        {
+          "domain": "mercadobitcoin.net",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://central.ajuda.mercadobitcoin.com.br/wiki/spaces/TF/pages/489783489"
             }
           ]
         }
       ],
       "unconfirmed_domains": [
         {
-          "domain": "mercadobitcoin.net",
-          "why": "redirects to mercadobitcoin.com.br; no independent source found"
-        },
-        {
           "domain": "mb.com.br",
-          "why": "redirects to mercadobitcoin.com.br; registry holder is a privacy service"
+          "why": "redirects to mercadobitcoin.com.br; the .br registry shows a privacy service as holder and no official page naming it was found. A 2025 press report describes a scam e-mail sent as deposito@mb.com.br"
         }
       ],
       "match": {
         "pattern": "mercado[-_.]?bitcoin"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 2,
+        "used_name": 2,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -585,6 +3084,10 @@
             {
               "type": "wikidata",
               "ref": "https://www.wikidata.org/wiki/Q97175280"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/MetaMask"
             }
           ]
         },
@@ -604,7 +3107,54 @@
         }
       ],
       "match": {
-        "pattern": "meta[-_.]?mask"
+        "pattern": "meta[-_.]?mask",
+        "excludes": "consensys-ddffed67"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "meteora",
+      "name": "Meteora",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "meteora.ag",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/MeteoraAg"
+            },
+            {
+              "type": "esma_whitepaper",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/meteora"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])meteora(?!l|z)",
+        "excludes": "meteora\\.lv|notif"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -618,6 +3168,10 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q131378477"
+            },
+            {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
             }
@@ -627,11 +3181,201 @@
       "unconfirmed_domains": [
         {
           "domain": "mexc.co",
-          "why": "serves the MEXC site; no independent source found"
+          "why": "one MEXC page calls it a regional domain, another says mexc.com is the only official site"
+        },
+        {
+          "domain": "mexc.fm",
+          "why": "one MEXC page calls it a regional domain, another says mexc.com is the only official site"
         }
       ],
       "match": {
-        "pattern": "(^|[^a-z])mexc|mexc([^a-z]|$)"
+        "pattern": "(^|[./-])mexc([./-]|$|[a-z0-9])|[a-z0-9](?<!zoo)(?<!o)mexc([./-]|$)",
+        "excludes": "zoo?mexc|cmexc|konstant|mexcol|mexcition"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 48,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "monad",
+      "name": "Monad",
+      "type": "network",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "monad.xyz",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/monad-xyz"
+            },
+            {
+              "type": "esma_whitepaper",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/monad"
+            }
+          ]
+        },
+        {
+          "domain": "monad.foundation",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://monad.xyz/"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z])monad(?!ic|nock|s\\b)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "morpho",
+      "name": "Morpho",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "morpho.org",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/morpho-org"
+            },
+            {
+              "type": "esma_whitepaper",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/morpho"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q138529372"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])morpho(?!log|s)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "myetherwallet",
+      "name": "MyEtherWallet (MEW)",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "myetherwallet.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/MyEtherWallet"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q96438863"
+            },
+            {
+              "type": "linked_from",
+              "ref": "https://www.mewwallet.com/"
+            }
+          ]
+        },
+        {
+          "domain": "mewwallet.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1464614025"
+            },
+            {
+              "type": "linked_from",
+              "ref": "https://app.myetherwallet.com/llms.txt"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "my-?ether-?wallet|(^|[./-])mew-?wallet"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "nexo",
+      "name": "Nexo",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "nexo.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1455341917"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q125243242"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "nexo.io",
+          "why": "former main domain; Nexo announced the move to nexo.com in a post that names it without a link"
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])nexo([./-]|$|pro|card|wallet|login|app|claim|fi)",
+        "excludes": "\\.com\\.ar"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -639,6 +3383,8 @@
       "name": "NovaDAX",
       "type": "exchange",
       "region": "latam",
+      "status": "closed",
+      "notes": "The exchange closed on 2026-12-01.",
       "official_domains": [
         {
           "domain": "novadax.com.br",
@@ -646,7 +3392,8 @@
           "evidence": [
             {
               "type": "registry_holder",
-              "ref": "https://rdap.registro.br/domain/novadax.com.br"
+              "ref": "https://rdap.registro.br/domain/novadax.com.br",
+              "holder": "NOVADAX BRASIL PAGAMENTOS LTDA"
             }
           ]
         }
@@ -654,11 +3401,17 @@
       "unconfirmed_domains": [
         {
           "domain": "novadax.com",
-          "why": "redirects to novadax.com.br; no independent source found"
+          "why": "redirects to novadax.com.br; no link was found on an official page"
         }
       ],
       "match": {
         "pattern": "nova[-_.]?dax"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 0,
+        "used_name": 0,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -677,13 +3430,227 @@
             },
             {
               "type": "app_store",
-              "ref": "OKX Inc."
+              "ref": "https://apps.apple.com/us/app/id1327268470"
             }
           ]
         }
       ],
       "match": {
-        "pattern": "okx"
+        "pattern": "okx",
+        "excludes": "prokx"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 48,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "ondo",
+      "name": "Ondo Finance",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "ondo.finance",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "regulator",
+              "ref": "https://reports.adviserinfo.sec.gov/reports/ADV/325197/PDF/325197.pdf"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/ondo-finance"
+            }
+          ]
+        },
+        {
+          "domain": "ondo.foundation",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://docs.ondo.finance/official-domains"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/ondo-finance"
+            }
+          ]
+        },
+        {
+          "domain": "ondoperps.xyz",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://docs.ondo.finance/official-domains"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])ondo([./-]|$|fi|finance|claim|airdrop|chain|app|rwa|drop|perp|global|token|vote|season|stock)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "onekey",
+      "name": "OneKey",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "onekey.so",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1609559473"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/OneKeyHQ"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])one-?key"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 8,
+        "used_name": 8,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "opensea",
+      "name": "OpenSea",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "opensea.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1582861796"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/opensea"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q106650129"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "open-?sea(?!rch|son)",
+        "excludes": "import"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "optimism",
+      "name": "Optimism",
+      "type": "network",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "optimism.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/ethereum-optimism"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/optimism"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q114416242"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "optimism",
+        "requires": "claim|airdrop|drop|app|bridge|eth|op|io|foundation|gov|reward|vote|token|swap|defi|chain|web3|finance|network|retro|superchain|\\."
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "orca",
+      "name": "Orca",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "orca.so",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/orca"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])orca([./-]|$|so|swap|dex|fi|pool|airdrop|claim|app|sol)",
+        "excludes": "orca-?(security|slicer|scan)",
+        "requires": "orca-?(so|swap|dex|fi|pool|airdrop|claim|app|sol|reward|trade|ttrade|earn)|(airdrop\\w*|app|swap|get|claim|reward\\w*|vote|earn|my|the|buy|launch)-?orca|orca\\.(so|app|fi)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -691,17 +3658,9 @@
       "name": "PancakeSwap",
       "type": "defi",
       "region": "global",
+      "status": "renamed",
+      "notes": "Renamed Pancake in November 2026.",
       "official_domains": [
-        {
-          "domain": "pancakeswap.finance",
-          "verified_on": "2026-12-17",
-          "evidence": [
-            {
-              "type": "defillama",
-              "ref": "https://api.llama.fi/protocols"
-            }
-          ]
-        },
         {
           "domain": "pancake.xyz",
           "verified_on": "2026-12-17",
@@ -711,10 +3670,115 @@
               "ref": "pancakeswap.finance"
             }
           ]
+        },
+        {
+          "domain": "pancakeswap.finance",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/pancakeswap"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/pancakeswap-token"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q111446865"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "pancakeswap.com",
+          "why": "pancake.xyz loads an API from farms-api.pancakeswap.com, which suggests control, but no page presents it as an official site"
+        },
+        {
+          "domain": "pancakeswap.info",
+          "why": "pancake.xyz loads a node from nodes.pancakeswap.info; same situation"
         }
       ],
       "match": {
-        "pattern": "pancake[-_.]?swap"
+        "pattern": "pancake[-_.]?swap|(^|[./-])pancake[-_.](xyz|finance|claim|app|airdrop|vote|reward|token|dex|fi)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "paribu",
+      "name": "Paribu",
+      "type": "exchange",
+      "region": "emea",
+      "official_domains": [
+        {
+          "domain": "paribu.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/tr/app/id1448200352"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "paribu",
+        "excludes": "bet|bahis|paribus|casino"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 10,
+        "used_name": 10,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "pendle",
+      "name": "Pendle",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "pendle.finance",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/pendle-finance"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/pendle"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q139023208"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "pendle"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -733,7 +3797,7 @@
             },
             {
               "type": "app_store",
-              "ref": "Phantom Technologies Incorporated"
+              "ref": "https://apps.apple.com/us/app/id1598432977"
             }
           ]
         },
@@ -752,6 +3816,197 @@
         "pattern": "phantom",
         "requires": "wal|wlt|phantom-?app|app-+phantom|web3|claim|airdrop|login|logn|log-in|signin|sso|auth|support|help|secur|verif|official|connect|download|extens|recover|restore|start|update|account|stake|staking|swap|token|reward|desktop|revoke|bonus|sol|dex|trade|(^|[./-])(en|eng|us|my|v\\d)-phantom",
         "excludes": "virtual-tap|dji|beautiful|opera|menace|ghost|phantom-?(mail|tech|force)|agent|zero"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "poloniex",
+      "name": "Poloniex",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "poloniex.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/hk/app/id1234141021"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/poloniex"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q55630228"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "poloniex"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 46,
+        "used_name": 46,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "polygon",
+      "name": "Polygon",
+      "type": "network",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "polygon.technology",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/0xPolygon"
+            },
+            {
+              "type": "esma_whitepaper",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/polygon-ecosystem-token"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q111446062"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "polygon",
+        "excludes": "polygon(e|al)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "polymarket",
+      "name": "Polymarket",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "polymarket.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/Polymarket"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/polymarket"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q123502863"
+            }
+          ]
+        },
+        {
+          "domain": "polymarket.us",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id6648798962"
+            },
+            {
+              "type": "linked_from",
+              "ref": "https://polymarket.com/"
+            }
+          ]
+        },
+        {
+          "domain": "polymarketexchange.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://polymarket.us/"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "poly-?market"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "pumpfun",
+      "name": "Pump.fun",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "pump.fun",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "esma_whitepaper",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/pump-fun"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q131313782"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "pump[-_.]?fun|pump\\.fun[-.]"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 48,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -767,12 +4022,55 @@
             {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q140254925"
             }
           ]
         }
       ],
       "match": {
-        "pattern": "rabby"
+        "pattern": "(?<!c)rabby"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Rainbow",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "rainbow.me",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/rainbow-me"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])rainbow",
+        "requires": "wal|rnbw|claim|airdrop|points|connect|login|swap|reward|rainbow-?(app|me|fi)|app-?rainbow|\\.me",
+        "excludes": "bridge|fish|meme|rainbow-?swap"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 20,
+        "used_name": 20,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -788,12 +4086,100 @@
             {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/raydium"
             }
           ]
         }
       ],
       "match": {
         "pattern": "raydium"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "renzo",
+      "name": "Renzo",
+      "type": "defi",
+      "region": "global",
+      "status": "renamed",
+      "notes": "Renamed Renzo Finance in September 2026.",
+      "official_domains": [
+        {
+          "domain": "renzofinance.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://www.renzoprotocol.com/"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/renzo"
+            }
+          ]
+        },
+        {
+          "domain": "renzoprotocol.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/renzo-restaked-eth"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])renzo"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 48,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "revokecash",
+      "name": "Revoke.cash",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "revoke.cash",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "referenced_by",
+              "ref": "https://support.metamask.io/more-web3/learn/how-to-revoke-smart-contract-allowances-token-approvals/"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "revoke[-_.]?cash"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -808,13 +4194,197 @@
           "evidence": [
             {
               "type": "app_store",
-              "ref": "BitPagos, Inc."
+              "ref": "https://apps.apple.com/br/app/id1221006761"
             }
           ]
         }
       ],
       "match": {
         "pattern": "(^|[.-])ripio"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 0,
+        "used_name": 0,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "robinhood",
+      "name": "Robinhood",
+      "type": "exchange",
+      "region": "na",
+      "official_domains": [
+        {
+          "domain": "robinhood.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id938003185"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/robinhoodmarkets"
+            },
+            {
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q18155123"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "robin-?hood",
+        "excludes": "toys|bingo|casino"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 49,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "rocketpool",
+      "name": "Rocket Pool",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "rocketpool.net",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/rocket-pool"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/rocket-pool"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "rocket-?pool"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "ronin",
+      "name": "Ronin",
+      "type": "network",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "roninchain.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/ronin-chain"
+            },
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1592675001"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/ronin"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])ronin",
+        "excludes": "fight"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 48,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "safe",
+      "name": "Safe",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "safe.global",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/safe-global"
+            },
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id6748754793"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q139813977"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/safe"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        },
+        {
+          "domain": "safefoundation.org",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://safe.global/"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "gnosis-safe.io",
+          "why": "former domain, redirects with HTTP 301 to safe.global. A migration post on forum.safefoundation.org links to it, but the link is marked as user content, so it was not accepted as proof"
+        }
+      ],
+      "match": {
+        "pattern": "gnosis-?safe|safe[-_.]?(global|wallet|\\{wallet)|(^|[./-])safe-(app|claim|eth|airdrop|token|foundation)|(claim|airdrop|app|vote|eligible|allocate|poll|whitelist)-safe\\."
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 48,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -828,6 +4398,145 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1548297139"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/safepal"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        },
+        {
+          "domain": "safepal.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://www.safepal.com/en/blog/scam-alert-beware-of-malicious-safepal-wallet-applications"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "safe[-_.]?pal"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "simpleswap",
+      "name": "SimpleSwap",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "simpleswap.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id6443775312"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/SimpleSwap"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "simple-?swap"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "sky",
+      "name": "Sky (formerly Maker)",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "sky.money",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/sky"
+            }
+          ]
+        },
+        {
+          "domain": "skyeco.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://sky.money/"
+            }
+          ]
+        },
+        {
+          "domain": "makerdao.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/maker"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q125455557"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])sky[-.]?(money|protocol|mavis_)|maker-?dao|(^|[./-])(claim|reward|upgrade|vote|app|stake|eco|ecosystems?|assets?|treasure)-sky\\.|sky-?(eco|maker|usds)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "solflare",
+      "name": "Solflare",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "solflare.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1580902717"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/solflare-wallet"
+            },
+            {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
             }
@@ -835,7 +4544,400 @@
         }
       ],
       "match": {
-        "pattern": "safe[-_.]?pal"
+        "pattern": "solflare"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 48,
+        "used_name": 48,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "spark",
+      "name": "Spark",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "spark.finance",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "redirected_from",
+              "ref": "spark.fi"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/spark-2"
+            }
+          ]
+        },
+        {
+          "domain": "spark.fi",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "registry_holder",
+              "ref": "https://rdap.fi/rdap/rdap/domain/spark.fi",
+              "holder": "Spark Foundation"
+            },
+            {
+              "type": "esma_whitepaper",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])spark",
+        "requires": "spark[-_.]?(fi|protocol|dex|defi|claim|vote|airdrop|drop|lend|finance|app|token|season|xyz|money|eligib|check|allocation|points|community|regist|stake|reward|ignition)|(claim|vote|voting|app|proposal|gov|governance|airdrop|reward|snapshot|eligib\\w*|allocation\\w*|register|check\\w*|stake|drops?|get|my)[-_.]spark",
+        "excludes": "sparks?-?dex|sparkswap|sparkz|sparkflare"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 48,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "stargate",
+      "name": "Stargate",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "stargate.finance",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://layerzero.network/"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/stargate-finance"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])star-?gate",
+        "excludes": "stargate-?\\.?gold|stargateai"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "starknet",
+      "name": "Starknet",
+      "type": "network",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "starknet.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/starknet-io"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/starknet"
+            }
+          ]
+        },
+        {
+          "domain": "starkware.co",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "esma_whitepaper",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv"
+            },
+            {
+              "type": "linked_from",
+              "ref": "https://www.starknet.io/"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q109621041"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "stark-?net|stark-?ware|strk-?(claim|airdrop|drop)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "sushiswap",
+      "name": "SushiSwap",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "sushi.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/sushiswap"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/sushi"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q111511434"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "sushi-?swap|(^|[./-])sushi-?(dex|app|fi|xswap)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "swyftx",
+      "name": "Swyftx",
+      "type": "exchange",
+      "region": "apac",
+      "official_domains": [
+        {
+          "domain": "swyftx.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/au/app/id1516986805"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/Swyftx"
+            }
+          ]
+        },
+        {
+          "domain": "swyftx.com.au",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "registry_holder",
+              "ref": "https://rdap.cctld.au/rdap/domain/swyftx.com.au",
+              "holder": "SWYFTX PTY LTD"
+            },
+            {
+              "type": "linked_from",
+              "ref": "https://swyftx.com/"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "swyftx"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 20,
+        "used_name": 20,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "tangem",
+      "name": "Tangem",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "tangem.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/tangem"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "tangem"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "tether",
+      "name": "Tether",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "tether.to",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/tether"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q47528658"
+            }
+          ]
+        },
+        {
+          "domain": "tether.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://tether.to/en/"
+            },
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id6759002210"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z])tether",
+        "excludes": "tethere"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "tokenpocket",
+      "name": "TokenPocket",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "tokenpocket.pro",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id6444625622"
+            }
+          ]
+        },
+        {
+          "domain": "tp.xyz",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://www.tokenpocket.pro/"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/token-pocket"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "token-?pocket"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 29,
+        "used_name": 29,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "tonkeeper",
+      "name": "Tonkeeper (now Keeper)",
+      "type": "wallet",
+      "region": "global",
+      "status": "renamed",
+      "notes": "Renamed Keeper in September 2026. Not related to Keeper Security or to the Waves Keeper Wallet.",
+      "official_domains": [
+        {
+          "domain": "keeperwallet.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1587742107"
+            },
+            {
+              "type": "redirected_from",
+              "ref": "https://tonkeeper.com"
+            }
+          ]
+        },
+        {
+          "domain": "tonkeeper.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id6474200809"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "ton-?keeper"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -849,6 +4951,14 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1631884497"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/trezor"
+            },
+            {
               "type": "wikidata",
               "ref": "https://www.wikidata.org/wiki/Q102265616"
             }
@@ -857,6 +4967,39 @@
       ],
       "match": {
         "pattern": "trezor"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "tronlink",
+      "name": "TronLink",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "tronlink.org",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1453530188"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "tron-?link"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -876,12 +5019,22 @@
             {
               "type": "wikidata",
               "ref": "https://www.wikidata.org/wiki/Q136330662"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/trustwallet"
             }
           ]
         }
       ],
       "match": {
         "pattern": "trust[-_.]?wallet"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     },
     {
@@ -895,6 +5048,57 @@
           "verified_on": "2026-12-17",
           "evidence": [
             {
+              "type": "github_verified",
+              "ref": "https://github.com/Uniswap"
+            },
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id6443944476"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/uniswap"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q104438477"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "uni[-_.]?swap"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "upbit",
+      "name": "Upbit",
+      "type": "exchange",
+      "region": "apac",
+      "official_domains": [
+        {
+          "domain": "upbit.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/upbit-official"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q55731875"
+            },
+            {
               "type": "defillama",
               "ref": "https://api.llama.fi/protocols"
             }
@@ -902,7 +5106,430 @@
         }
       ],
       "match": {
-        "pattern": "uni[-_.]?swap"
+        "pattern": "upbit",
+        "excludes": "\\.bet$"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 11,
+        "used_name": 11,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "uphold",
+      "name": "Uphold",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "uphold.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/uphold"
+            },
+            {
+              "type": "regulator",
+              "ref": "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10531-938277"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q22073141"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z])uphold",
+        "excludes": "investment"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "valr",
+      "name": "VALR",
+      "type": "exchange",
+      "region": "emea",
+      "official_domains": [
+        {
+          "domain": "valr.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/za/app/id1453499428"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])valr([./-]|$)"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 0,
+        "used_name": 0,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "walletconnect",
+      "name": "WalletConnect",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "walletconnect.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/WalletConnect"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q123451516"
+            }
+          ]
+        },
+        {
+          "domain": "reown.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://walletconnect.com/terms"
+            },
+            {
+              "type": "redirected_from",
+              "ref": "https://cloud.walletconnect.com"
+            }
+          ]
+        },
+        {
+          "domain": "walletconnect.network",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://docs.walletconnect.com"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/connect-token-wct"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "walletconnect.org",
+          "why": "redirects to walletconnect.com, no page of the brand was found pointing to it"
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z])walletconnect(?!or|ed)"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "wazirx",
+      "name": "WazirX",
+      "type": "exchange",
+      "region": "apac",
+      "official_domains": [
+        {
+          "domain": "wazirx.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/in/app/id1349082789"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q127604628"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "wazirx"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 10,
+        "used_name": 10,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "whitebit",
+      "name": "WhiteBIT",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "whitebit.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/whitebit-exchange"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q113381618"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        },
+        {
+          "domain": "whitebit.eu",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "regulator",
+              "ref": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "white-?bit"
+      },
+      "count": {
+        "status": "small_sample",
+        "read": 13,
+        "used_name": 13,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "wormhole",
+      "name": "Wormhole",
+      "type": "service",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "wormhole.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/wormhole"
+            },
+            {
+              "type": "referenced_by",
+              "ref": "https://docs.monad.xyz/tooling-and-infra/cross-chain"
+            }
+          ]
+        },
+        {
+          "domain": "portalbridge.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://wormhole.com/"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        },
+        {
+          "domain": "wormholescan.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://wormhole.com/"
+            }
+          ]
+        },
+        {
+          "domain": "wormholelabs.xyz",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://portalbridge.com/"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "worm-?hole"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "xaman",
+      "name": "Xaman (formerly Xumm)",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "xaman.app",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1492302343"
+            }
+          ]
+        },
+        {
+          "domain": "xrpl-labs.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/XRPL-Labs"
+            },
+            {
+              "type": "linked_from",
+              "ref": "https://xaman.app"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "xumm.app",
+          "why": "former name; the address shows no site and is kept only for old app links"
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z])xaman|xumm"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "zerion",
+      "name": "Zerion",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "zerion.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "https://apps.apple.com/us/app/id1456732565"
+            },
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/zeriontech"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z])zerion"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
+      }
+    },
+    {
+      "id": "zksync",
+      "name": "ZKsync",
+      "type": "network",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "zksync.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://matterlabs.com/"
+            },
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "coingecko",
+              "ref": "https://api.coingecko.com/api/v3/coins/zksync"
+            }
+          ]
+        },
+        {
+          "domain": "matterlabs.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "redirected_from",
+              "ref": "matter-labs.io"
+            }
+          ]
+        },
+        {
+          "domain": "matter-labs.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "github_verified",
+              "ref": "https://github.com/matter-labs"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "zknation.io",
+          "why": "only a white paper filed in the European register was found"
+        }
+      ],
+      "match": {
+        "pattern": "zk-?sync|zk-?nation"
+      },
+      "count": {
+        "status": "reviewed",
+        "read": 50,
+        "used_name": 50,
+        "read_on": "2026-12-17"
       }
     }
   ]

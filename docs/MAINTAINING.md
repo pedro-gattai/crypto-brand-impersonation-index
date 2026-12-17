@@ -6,6 +6,12 @@ The `update-counts` workflow opens a pull request every Monday. Check that no br
 
 By hand: `python3 scripts/count.py && python3 scripts/build.py`.
 
+## Monthly
+
+Run `GITHUB_TOKEN=$(gh auth token) python3 scripts/evidence.py --quiet`. It goes back to every source. A `FAIL` may be a rename, an expired domain or a hijack: move the domain to `unconfirmed_domains` first and investigate later. Open by hand what it marks as `manual`.
+
+Also open the domains of brands that closed. Domains of dead companies get sold.
+
 ## Reviewing an official domain
 
 1. Open each `ref` yourself. Type the address instead of following a link from the pull request.

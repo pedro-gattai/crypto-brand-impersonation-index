@@ -14,6 +14,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      actions: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,3 +34,5 @@ jobs:
           git commit -m "Count of $day"
           git push -u origin "counts/$day"
           gh pr create --title "Count of $day" --body "Automatic weekly count. Check for changes above 30% before merging."
+          # A pull request opened with this token does not trigger the required check, so start it here.
+          gh workflow run validate.yml --ref "counts/$day"

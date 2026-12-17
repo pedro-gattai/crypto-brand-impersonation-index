@@ -4,7 +4,7 @@
 
 | File | Content |
 |---|---|
-| `official-domains.json` | `{"uniswap.org": "uniswap", ...}`, confirmed domains only |
+| `official-domains.json` | `{"uniswap.org": "uniswap", ...}`, confirmed domains of brands that still operate |
 | `official-domains.txt` | The same domains, one per line |
 | `latest-counts.json` | The latest count, with totals and one object per brand |
 
@@ -17,14 +17,18 @@ These files are generated. Do not edit them by hand.
 | Field | Meaning |
 |---|---|
 | `id` | Stable key, a-z and 0-9 |
-| `name`, `type`, `region` | Display name; `wallet`, `exchange` or `defi`; where the brand mainly operates |
+| `name` | Display name |
+| `type` | `exchange`, `wallet`, `defi`, `network` (blockchains) or `service` (NFT markets, explorers, data, stablecoin issuers, messaging) |
+| `region` | Where the brand mainly operates |
+| `status` | Only when not active: `closed`, or `renamed` with the new name in `notes` |
 | `official_domains[]` | `domain`, `verified_on` and `evidence[]`, each with `type` and `ref` |
 | `unconfirmed_domains[]` | Probably official, but without independent evidence. Never treated as official |
 | `match` | Name rule for the count: `pattern`, and optionally `requires` and `excludes` |
+| `count` | How the rule was reviewed: `status`, `read`, `used_name`, `read_on` |
 
 ## History: `data/counts/`
 
-One CSV and one JSON per date. CSV columns: `brand_id`, `brand`, `type`, `region`, `registered_domains`, `addresses`, `on_shared_hosting`, `in_scamsniffer`, `in_metamask`.
+One CSV and one JSON per date. CSV columns: `brand_id`, `brand`, `type`, `region`, `registered_domains`, `addresses`, `on_shared_hosting`, `in_scamsniffer`, `in_metamask`, `count_status`. Brands with `not_counted` do not appear.
 
 ## Use it safely
 

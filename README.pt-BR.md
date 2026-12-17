@@ -10,7 +10,7 @@
 </picture>
 
 <!-- summary:start -->
-**17/12/2026:** 28.708 endereços de phishing listados usam o nome de uma de 33 marcas, em 16.676 domínios registrados. 38% dos endereços estão em hospedagem gratuita ou construtores de site.
+**17/12/2026:** 56.610 endereços de phishing listados usam o nome de uma de 132 marcas, em 37.891 domínios registrados. 28% dos endereços estão em hospedagem gratuita ou construtores de site.
 <!-- summary:end -->
 
 ## Por que existe
@@ -19,7 +19,7 @@ As listas de bloqueio dizem quais sites são ruins. Elas não dizem **qual ender
 
 ## Como usar
 
-Um arquivo simples, `domínio → marca`, sem chave e sem cadastro:
+Um arquivo simples, `domínio → marca`, sem chave e sem cadastro. Marcas que fecharam ficam de fora, porque os domínios delas costumam ser vendidos:
 
 ```bash
 curl -s https://raw.githubusercontent.com/pedro-gattai/crypto-brand-impersonation-index/main/dist/official-domains.json
@@ -32,18 +32,26 @@ Compare o **final** do endereço, a partir de um ponto: `uniswap.org.exemplo.top
 <!-- table:start -->
 | Marca | Tipo | Domínios registrados | Endereços |
 |---|---|---:|---:|
-| Coinbase | Corretora | 2.570 | 4.840 |
-| MetaMask | Carteira | 1.516 | 2.979 |
+| Coinbase | Corretora | 2.569 | 4.805 |
+| MetaMask | Carteira | 1.516 | 2.936 |
 | Binance | Corretora | 1.367 | 1.518 |
-| Lido | DEX / DeFi | 1.264 | 1.520 |
+| ZKsync | Rede | 1.176 | 1.398 |
+| Lido | DEX / DeFi | 1.160 | 1.402 |
 | Uniswap | DEX / DeFi | 1.130 | 1.569 |
-| Trust Wallet | Carteira | 1.048 | 1.569 |
-| Aave | DEX / DeFi | 1.042 | 1.183 |
-| Ledger | Carteira | 903 | 1.838 |
-| OKX | Corretora | 837 | 1.624 |
+| Arbitrum | Rede | 1.071 | 1.465 |
+| Trust Wallet | Carteira | 1.047 | 1.568 |
+| Aave | DEX / DeFi | 1.041 | 1.182 |
+| LayerZero | Serviço | 980 | 1.146 |
+| OKX | Corretora | 835 | 1.622 |
+| Ledger | Carteira | 834 | 1.741 |
+| EigenCloud (formerly EigenLayer) | DEX / DeFi | 811 | 972 |
+| Starknet | Rede | 807 | 962 |
+| Optimism | Rede | 794 | 871 |
+| OpenSea | Serviço | 782 | 2.685 |
+| Ethena | DEX / DeFi | 773 | 1.078 |
+| Pendle | DEX / DeFi | 729 | 812 |
+| Blur | Serviço | 726 | 842 |
 | Trezor | Carteira | 692 | 2.281 |
-| PancakeSwap | DEX / DeFi | 627 | 981 |
-| Kraken | Corretora | 584 | 769 |
 
 Todas as marcas: [`data/counts/2026-12-17.csv`](data/counts/2026-12-17.csv)
 <!-- table:end -->
@@ -53,10 +61,10 @@ Número alto **não** quer dizer que a marca é insegura. Quer dizer que golpist
 ## O que vale como oficial
 
 <!-- brands:start -->
-33 marcas, 42 domínios confirmados e 10 à espera de prova melhor.
+**132 marcas** (51 corretoras, 24 carteiras, 33 protocolos DeFi, 9 redes, 15 serviços), 191 domínios confirmados e 38 não confirmados.
 <!-- brands:end -->
 
-Um domínio só entra com uma prova que **ele mesmo não controla**: página do aplicativo na loja, registro da empresa, DefiLlama, Wikidata ou link de um domínio já confirmado. Redirecionar para o site verdadeiro não vale, porque qualquer pessoa pode registrar um nome e fazer isso.
+Um domínio só entra com prova que **ele mesmo não controla**: uma forte (página na App Store, organização verificada no GitHub, registro da empresa, registro de empresa autorizada) ou duas mais fracas, de fontes diferentes. Redirecionar para o site verdadeiro não vale, porque qualquer pessoa pode registrar um nome e fazer isso. A regra completa está no [CONTRIBUTING](CONTRIBUTING.md), e o `scripts/evidence.py` volta a cada fonte para conferir.
 
 Estar aqui significa que conferimos o endereço naquela data. Não é recomendação de usar o serviço.
 
@@ -65,7 +73,7 @@ Estar aqui significa que conferimos o endereço naquela data. Não é recomenda�
 Não precisa programar. Boas primeiras contribuições:
 
 <!-- pending:start -->
-Ache uma prova independente para um destes 10 domínios: `binance.org`, `bitso.com.br`, `bitpreco.com`, `curve.fi`, `exodus.io`, `hyperfoundation.org`, `mercadobitcoin.net`, `mb.com.br`, `mexc.co`, `novadax.com`.
+Ache uma prova independente para um destes 27 domínios: `balancer.finance`, `binance.org`, `bnbchain.org`, `bitso.com.br`, `bitpreco.com`, `bybit.kz`, `blockscan.com`, `etherscan.com`, `exodus.io`, `gate.io`, `gatedex.com`, `gmtrade.xyz` e mais 15 em [`data/brands.json`](data/brands.json).
 <!-- pending:end -->
 
 As regras estão no [CONTRIBUTING](CONTRIBUTING.md), em inglês. Contribuições em português são bem-vindas.

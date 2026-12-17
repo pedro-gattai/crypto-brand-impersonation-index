@@ -14,19 +14,68 @@ import re
 import sys
 import urllib.error
 import urllib.request
+from urllib.parse import urlsplit
 
 from index_lib import EXTRA_HOSTS, host_of, load_brands, load_lists, load_psl, under
 
-TYPES = {"wallet", "exchange", "defi"}
+TYPES = {"wallet", "exchange", "defi", "network", "service"}
 REGIONS = {"global", "latam", "apac", "emea", "na"}
-EVIDENCE = {"app_store", "defillama", "wikidata", "registry_holder", "linked_from", "redirected_from"}
+# A domain is confirmed with one STRONG piece or two SUPPORTING pieces of different types.
+# Supporting sources are edited by their communities or filed without approval, so one alone is not enough.
+STRONG = {"app_store", "github_verified", "registry_holder", "regulator"}
+SUPPORTING = {"defillama", "coingecko", "wikidata", "esma_whitepaper"}
+# Registries that check the holder against a company number. Elsewhere the holder types the name,
+# so registry_holder counts as supporting.
+CHECKED_REGISTRIES = (".br", ".au")
+# Valid only when the source is a domain of the same brand that is already confirmed.
+CHAIN = {"linked_from", "redirected_from"}
+# A link from the official pages of ANOTHER brand in the index. Two brands, or one brand plus
+# one supporting source, are enough. The other brand must be confirmed without this type.
+PEER = "referenced_by"
+EVIDENCE = STRONG | SUPPORTING | CHAIN | {PEER}
+COUNT_STATUS = {"reviewed", "small_sample", "not_counted"}
 DOMAIN = re.compile(r"^(?!-)[a-z0-9-]+(\.[a-z0-9-]+)+$")
 # Official domains that a phishing list carries by mistake. Add one only with a link to the report.
 LISTED_BY_MISTAKE = {"metamask.com"}
 
 
+def source_host(evidence):
+    ref = evidence["ref"]
+    return (urlsplit(ref if "//" in ref else "https://" + ref).hostname or "").removeprefix("www.")
+
+
+def peer_map(brands):
+    """domain -> brand id, for domains that stand without any link from other brands."""
+    return {dom: b["id"] for b in brands for dom in confirmed(b.get("official_domains", []))}
+
+
+def confirmed(domains, brand_id=None, peers=None):
+    """Domains whose evidence holds, following chains only from domains that hold on their own."""
+    ok = set()
+    for d in domains:
+        pieces = [e for e in d.get("evidence", []) if e.get("ref")]
+        types = {e.get("type") for e in pieces}
+        weak_registry = "registry_holder" in types and not d["domain"].endswith(CHECKED_REGISTRIES)
+        strong = types & STRONG - ({"registry_holder"} if weak_registry else set())
+        voices = {owner for e in pieces if e.get("type") == PEER
+                  for dom, owner in (peers or {}).items() if owner != brand_id and under(source_host(e), dom)}
+        if strong or len(types & SUPPORTING) + weak_registry + len(voices) >= 2:
+            ok.add(d["domain"])
+    grew = True
+    while grew:
+        grew = False
+        for d in domains:
+            if d["domain"] not in ok and any(
+                    e.get("type") in CHAIN and e.get("ref") and any(under(source_host(e), o) for o in ok)
+                    for e in d.get("evidence", [])):
+                ok.add(d["domain"])
+                grew = True
+    return ok
+
+
 def check(brands):
     errors, seen, ids = [], {}, set()
+    peers = peer_map(brands)
     for b in brands:
         name = b.get("id", "?")
 
@@ -42,6 +91,10 @@ def check(brands):
             bad(f"type must be one of {sorted(TYPES)}")
         if b.get("region") not in REGIONS:
             bad(f"region must be one of {sorted(REGIONS)}")
+        if b.get("status", "active") not in {"active", "closed", "renamed"}:
+            bad("status must be active, closed or renamed")
+        if b.get("status") in {"closed", "renamed"} and not b.get("notes"):
+            bad("closed or renamed brands need notes with the date")
         if not b.get("official_domains"):
             bad("needs at least one official domain")
         own = {d.get("domain") for d in b.get("official_domains", [])}
@@ -65,17 +118,26 @@ def check(brands):
                     bad(f"{dom}: redirecting to the brand proves nothing, anyone can do it")
                 elif e.get("type") not in EVIDENCE or not e.get("ref"):
                     bad(f"{dom}: evidence needs a known type and a ref")
-                elif e["type"] in {"linked_from", "redirected_from"}:
-                    src = re.sub(r"^https?://(www\.)?", "", e["ref"]).split("/")[0]
-                    if not any(o != dom and under(src, o) for o in own):
-                        bad(f"{dom}: {e['type']} must point to another official domain of the same brand")
-            if ev and all(e.get("type") in {"linked_from", "redirected_from"} for e in ev) and len(own) == 1:
-                bad(f"{dom}: needs independent evidence")
+                elif e["type"] == "app_store" and not re.search(r"apps\.apple\.com/.*id\d+", e["ref"]):
+                    bad(f"{dom}: app_store needs the apps.apple.com URL with the numeric id")
+                elif e["type"] == "registry_holder" and not e.get("holder"):
+                    bad(f"{dom}: registry_holder needs the legal name in holder")
             try:
                 if dt.date.fromisoformat(d.get("verified_on", "")) > dt.date.today() + dt.timedelta(1):
                     bad(f"{dom}: verified_on is in the future")
             except ValueError:
                 bad(f"{dom}: verified_on must be YYYY-MM-DD")
+        for dom in own - confirmed(b.get("official_domains", []), name, peers):
+            bad(f"{dom}: needs one strong piece of evidence or two supporting ones of different types")
+        status = b.get("count", {}).get("status")
+        if status not in COUNT_STATUS:
+            bad(f"count.status must be one of {sorted(COUNT_STATUS)}")
+        if status in {"reviewed", "small_sample"}:
+            read, used = b["count"].get("read", 0), b["count"].get("used_name", 0)
+            if status == "reviewed" and (read < 50 or used < 48):
+                bad("reviewed needs 50 addresses read and at least 48 that use the name")
+            if status == "small_sample" and not 0 <= read < 50:
+                bad("small_sample is for brands with fewer than 50 addresses")
         m = b.get("match", {})
         for k in ("pattern", "requires", "excludes"):
             if k in m:
@@ -83,8 +145,8 @@ def check(brands):
                     re.compile(m[k])
                 except re.error as e:
                     bad(f"match.{k}: {e}")
-        if not m.get("pattern"):
-            bad("match.pattern is required")
+        if not m.get("pattern") and status != "not_counted":
+            bad("match.pattern is required unless count.status is not_counted")
     return errors
 
 
