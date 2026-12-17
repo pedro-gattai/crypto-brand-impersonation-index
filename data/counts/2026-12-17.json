@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-17",
+  "lists": {
+    "scamsniffer": 351452,
+    "metamask": 127514,
+    "union": 467722,
+    "in_both": 11244
+  },
+  "total": {
+    "addresses": 28708,
+    "registered_domains": 16676,
+    "on_shared_hosting": 10861
+  },
+  "by_type": {
+    "defi": {
+      "addresses": 8427,
+      "registered_domains": 5947
+    },
+    "exchange": {
+      "addresses": 9560,
+      "registered_domains": 6082
+    },
+    "wallet": {
+      "addresses": 10745,
+      "registered_domains": 4719
+    }
+  },
+  "top_suffixes": [
+    [
+      "com",
+      6757
+    ],
+    [
+      "org",
+      798
+    ],
+    [
+      "com.cn",
+      732
+    ],
+    [
+      "xyz",
+      635
+    ],
+    [
+      "net",
+      627
+    ],
+    [
+      "app",
+      451
+    ],
+    [
+      "io",
+      450
+    ],
+    [
+      "top",
+      387
+    ],
+    [
+      "live",
+      285
+    ],
+    [
+      "ph",
+      274
+    ]
+  ],
+  "top_shared_hosts": [
+    [
+      "pages.dev",
+      5214
+    ],
+    [
+      "sites.google.com",
+      936
+    ],
+    [
+      "vercel.app",
+      869
+    ],
+    [
+      "gitbook.io",
+      696
+    ],
+    [
+      "webflow.io",
+      693
+    ],
+    [
+      "wixstudio.com",
+      673
+    ],
+    [
+      "blogspot.com",
+      320
+    ],
+    [
+      "typedream.app",
+      266
+    ],
+    [
+      "netlify.app",
+      233
+    ],
+    [
+      "web.app",
+      188
+    ]
+  ]
+}

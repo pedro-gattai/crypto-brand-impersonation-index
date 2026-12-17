@@ -1,0 +1,34 @@
+brand_id,brand,type,region,registered_domains,addresses,on_shared_hosting,in_scamsniffer,in_metamask
+coinbase,Coinbase,exchange,global,2570,4840,2035,1022,3952
+metamask,MetaMask,wallet,global,1516,2979,1351,1463,1624
+binance,Binance,exchange,global,1367,1518,118,650,876
+lido,Lido,defi,global,1264,1520,181,1408,122
+uniswap,Uniswap,defi,global,1130,1569,333,1222,372
+trustwallet,Trust Wallet,wallet,global,1048,1569,470,468,1151
+aave,Aave,defi,global,1042,1183,126,965,273
+ledger,Ledger,wallet,global,903,1838,927,248,1599
+okx,OKX,exchange,global,837,1624,777,668,1054
+trezor,Trezor,wallet,global,692,2281,1566,109,2181
+pancakeswap,PancakeSwap,defi,global,627,981,320,898,94
+kraken,Kraken,exchange,global,584,769,161,105,666
+hyperliquid,Hyperliquid,defi,global,583,722,131,465,291
+1inch,1inch,defi,global,564,685,96,546,148
+curve,Curve,defi,global,312,1134,796,343,831
+jupiter,Jupiter,defi,global,242,333,77,259,82
+bitget,Bitget,exchange,global,240,275,30,160,123
+rabby,Rabby,wallet,global,229,886,581,121,769
+raydium,Raydium,defi,global,224,304,70,238,80
+kucoin,KuCoin,exchange,global,201,217,16,144,74
+bybit,Bybit,exchange,global,190,210,17,114,97
+exodus,Exodus,wallet,global,139,697,432,156,542
+phantom,Phantom,wallet,global,125,387,256,92,302
+safepal,SafePal,wallet,global,115,127,12,46,83
+mexc,MEXC,exchange,global,110,112,2,38,74
+bitso,Bitso,exchange,latam,6,6,0,2,4
+foxbit,Foxbit,exchange,latam,2,2,0,0,2
+mercadobitcoin,Mercado Bitcoin,exchange,latam,2,2,0,2,0
+bipa,Bipa,exchange,latam,0,0,0,0,0
+bity,Bity,exchange,latam,0,0,0,0,0
+coinext,Coinext,exchange,latam,0,1,1,0,1
+novadax,NovaDAX,exchange,latam,0,0,0,0,0
+ripio,Ripio,exchange,latam,0,0,0,0,0

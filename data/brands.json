@@ -1,0 +1,909 @@
+{
+  "schema_version": 1,
+  "brands": [
+    {
+      "id": "1inch",
+      "name": "1inch",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "1inch.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        },
+        {
+          "domain": "1inch.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://1inch.com/"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "1[-_.]?inch"
+      }
+    },
+    {
+      "id": "aave",
+      "name": "Aave",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "aave.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "aave",
+        "excludes": "gotchi"
+      }
+    },
+    {
+      "id": "binance",
+      "name": "Binance",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "binance.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "app_store",
+              "ref": "Binance Switzerland AG"
+            }
+          ]
+        },
+        {
+          "domain": "binance.us",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "BAM TECHNOLOGY SERVICES INC"
+            }
+          ]
+        },
+        {
+          "domain": "bnbchain.org",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "binance.org",
+          "why": "redirects to bnbchain.org; nothing found that points back to it"
+        }
+      ],
+      "match": {
+        "pattern": "binance"
+      }
+    },
+    {
+      "id": "bipa",
+      "name": "Bipa",
+      "type": "exchange",
+      "region": "latam",
+      "official_domains": [
+        {
+          "domain": "bipa.app",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "Bipa Intermediacao de Ativos Digitais"
+            }
+          ]
+        },
+        {
+          "domain": "bipa.com.br",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "registry_holder",
+              "ref": "https://rdap.registro.br/domain/bipa.com.br"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[.-])bipa([.-]|$)"
+      }
+    },
+    {
+      "id": "bitget",
+      "name": "Bitget",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "bitget.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "bitget"
+      }
+    },
+    {
+      "id": "bitso",
+      "name": "Bitso",
+      "type": "exchange",
+      "region": "latam",
+      "official_domains": [
+        {
+          "domain": "bitso.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "T&S Tech, S.A.P.I. de C.V."
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "bitso.com.br",
+          "why": "redirects to bitso.com; registry holder is a privacy service"
+        }
+      ],
+      "match": {
+        "pattern": "(^|[.-])bitso([.-]|$)"
+      }
+    },
+    {
+      "id": "bity",
+      "name": "Bity",
+      "type": "exchange",
+      "region": "latam",
+      "official_domains": [
+        {
+          "domain": "bity.com.br",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "registry_holder",
+              "ref": "https://rdap.registro.br/domain/bity.com.br"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "bitpreco.com",
+          "why": "redirects to bity.com.br; no independent source found"
+        }
+      ],
+      "match": {
+        "pattern": "(^|[.-])(bitpreco|bity)([.-]|$)"
+      },
+      "notes": "Formerly BitPreço. The exchange announced its closure; kept because old names are often reused in scams."
+    },
+    {
+      "id": "bybit",
+      "name": "Bybit",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "bybit.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "bybit"
+      }
+    },
+    {
+      "id": "coinbase",
+      "name": "Coinbase",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "coinbase.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "app_store",
+              "ref": "Coinbase, Inc."
+            }
+          ]
+        },
+        {
+          "domain": "base.org",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "coin[-_.]?base"
+      }
+    },
+    {
+      "id": "coinext",
+      "name": "Coinext",
+      "type": "exchange",
+      "region": "latam",
+      "official_domains": [
+        {
+          "domain": "coinext.com.br",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "registry_holder",
+              "ref": "https://rdap.registro.br/domain/coinext.com.br"
+            },
+            {
+              "type": "app_store",
+              "ref": "Coinext Servicos Digitais Ltda."
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[./-])coinext([./-]|$)",
+        "excludes": "base|apps-|-u/|-en/"
+      },
+      "notes": "'coinext' is also used as short for 'coin extension' in pages that imitate Coinbase, so the rule is strict."
+    },
+    {
+      "id": "curve",
+      "name": "Curve",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "curve.finance",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "curve.fi",
+          "why": "redirects to curve.finance; nothing on curve.finance points back to it"
+        }
+      ],
+      "match": {
+        "pattern": "curve",
+        "requires": "curve[-_.]?(fi|f1|finan|fl|fin|dao|lp|swap|dex|web3|crv|claim|reward|drop|eth|usd)|(claim|vote|voting|gov|governance|propose|proposal|app|drops?|airdrop|stake)[-_.]?curve",
+        "excludes": "ember|liquidcurve|crosscurve|curved|curves\\d|s-curve|learning"
+      }
+    },
+    {
+      "id": "exodus",
+      "name": "Exodus",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "exodus.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "app_store",
+              "ref": "Exodus Movement Inc"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "exodus.io",
+          "why": "redirects to exodus.com; nothing on exodus.com points back to it"
+        }
+      ],
+      "match": {
+        "pattern": "exodus",
+        "requires": "wal|wlt|live|app|web3|claim|airdrop|login|logn|log-in|signin|sso|auth|support|help|secur|verif|official|connect|download|extens|recover|restore|start|update|account|stake|staking|swap|token|reward|desktop|revoke|bonus|webexodus|exodus-?(io|com|movement)|(en|eng|us)-?exodus|cdn",
+        "excludes": "ebook|church|book\\b"
+      }
+    },
+    {
+      "id": "foxbit",
+      "name": "Foxbit",
+      "type": "exchange",
+      "region": "latam",
+      "official_domains": [
+        {
+          "domain": "foxbit.com.br",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "registry_holder",
+              "ref": "https://rdap.registro.br/domain/foxbit.com.br"
+            },
+            {
+              "type": "app_store",
+              "ref": "Foxbit Servicos Digitais SA"
+            }
+          ]
+        },
+        {
+          "domain": "foxbit.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://foxbit.com.br/"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z])foxbit"
+      }
+    },
+    {
+      "id": "hyperliquid",
+      "name": "Hyperliquid",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "hyperliquid.xyz",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "hyperfoundation.org",
+          "why": "presents itself as the Hyper Foundation; no link found on hyperliquid.xyz"
+        }
+      ],
+      "match": {
+        "pattern": "hyper[-_.]?liquid"
+      }
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "jup.ag",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "jupiter",
+        "requires": "wal|wlt|live|app|web3|claim|airdrop|login|logn|log-in|signin|sso|auth|support|help|secur|verif|official|connect|download|extens|recover|restore|start|update|account|stake|staking|swap|token|reward|desktop|revoke|bonus|drop|\\bag\\b|exchange|station|dex|trade|lend|vote|dao|perp|sol|launch",
+        "excludes": "spacequest|octupus|platform|case|florida|hospital|inlet|planet|optic|jupyter"
+      }
+    },
+    {
+      "id": "kraken",
+      "name": "Kraken",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "kraken.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "app_store",
+              "ref": "Payward, Inc."
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "kraken",
+        "excludes": "onion|mirror|ssil|ssyl|zerkal|darknet|darkweb|market(?!s)|consig|whatskraken|thecontrol|diagnos|\\btor\\b|kra\\d|rum|ssylka|vhod|\\.ru\\b|f7n|1893|kraken-?\\d+(at)?\\b|studio|sloot|slot|ssrf|balanced|casino|kraken\\.cool"
+      }
+    },
+    {
+      "id": "kucoin",
+      "name": "KuCoin",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "kucoin.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "kucoin"
+      }
+    },
+    {
+      "id": "ledger",
+      "name": "Ledger",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "ledger.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q65770312"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "ledger",
+        "requires": "(^|[./])(\\d+-?)?ledger\\.|wal|wlt|live|app|web3|claim|airdrop|login|logn|log-in|signin|sso|auth|support|help|secur|verif|official|connect|download|extens|recover|restore|start|update|account|stake|staking|swap|token|reward|desktop|revoke|bonus|nano|stax|hardware|device|ledger-?(com|io)\\b|(^|[./-])(en|us|eu|com|io)-ledger",
+        "excludes": "zenledger|xrp|hyperledger|openledger|general|quantum|qfs|ledger(ly|line|on|x)\\b|city|family|heritage|contracting|minimal|book|kimchi|clear-ledger|split|ale-ledger"
+      }
+    },
+    {
+      "id": "lido",
+      "name": "Lido",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "lido.fi",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "lido"
+      }
+    },
+    {
+      "id": "mercadobitcoin",
+      "name": "Mercado Bitcoin",
+      "type": "exchange",
+      "region": "latam",
+      "official_domains": [
+        {
+          "domain": "mercadobitcoin.com.br",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "registry_holder",
+              "ref": "https://rdap.registro.br/domain/mercadobitcoin.com.br"
+            },
+            {
+              "type": "app_store",
+              "ref": "Mercado Bitcoin Servicos Digitais"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "mercadobitcoin.net",
+          "why": "redirects to mercadobitcoin.com.br; no independent source found"
+        },
+        {
+          "domain": "mb.com.br",
+          "why": "redirects to mercadobitcoin.com.br; registry holder is a privacy service"
+        }
+      ],
+      "match": {
+        "pattern": "mercado[-_.]?bitcoin"
+      }
+    },
+    {
+      "id": "metamask",
+      "name": "MetaMask",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "metamask.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q97175280"
+            }
+          ]
+        },
+        {
+          "domain": "metamask.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "redirected_from",
+              "ref": "metamask.io"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "meta[-_.]?mask"
+      }
+    },
+    {
+      "id": "mexc",
+      "name": "MEXC",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "mexc.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "mexc.co",
+          "why": "serves the MEXC site; no independent source found"
+        }
+      ],
+      "match": {
+        "pattern": "(^|[^a-z])mexc|mexc([^a-z]|$)"
+      }
+    },
+    {
+      "id": "novadax",
+      "name": "NovaDAX",
+      "type": "exchange",
+      "region": "latam",
+      "official_domains": [
+        {
+          "domain": "novadax.com.br",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "registry_holder",
+              "ref": "https://rdap.registro.br/domain/novadax.com.br"
+            }
+          ]
+        }
+      ],
+      "unconfirmed_domains": [
+        {
+          "domain": "novadax.com",
+          "why": "redirects to novadax.com.br; no independent source found"
+        }
+      ],
+      "match": {
+        "pattern": "nova[-_.]?dax"
+      }
+    },
+    {
+      "id": "okx",
+      "name": "OKX",
+      "type": "exchange",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "okx.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "app_store",
+              "ref": "OKX Inc."
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "okx"
+      }
+    },
+    {
+      "id": "pancakeswap",
+      "name": "PancakeSwap",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "pancakeswap.finance",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        },
+        {
+          "domain": "pancake.xyz",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "redirected_from",
+              "ref": "pancakeswap.finance"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "pancake[-_.]?swap"
+      }
+    },
+    {
+      "id": "phantom",
+      "name": "Phantom",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "phantom.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "app_store",
+              "ref": "Phantom Technologies Incorporated"
+            }
+          ]
+        },
+        {
+          "domain": "phantom.app",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "linked_from",
+              "ref": "https://phantom.com/"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "phantom",
+        "requires": "wal|wlt|phantom-?app|app-+phantom|web3|claim|airdrop|login|logn|log-in|signin|sso|auth|support|help|secur|verif|official|connect|download|extens|recover|restore|start|update|account|stake|staking|swap|token|reward|desktop|revoke|bonus|sol|dex|trade|(^|[./-])(en|eng|us|my|v\\d)-phantom",
+        "excludes": "virtual-tap|dji|beautiful|opera|menace|ghost|phantom-?(mail|tech|force)|agent|zero"
+      }
+    },
+    {
+      "id": "rabby",
+      "name": "Rabby",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "rabby.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "rabby"
+      }
+    },
+    {
+      "id": "raydium",
+      "name": "Raydium",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "raydium.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "raydium"
+      }
+    },
+    {
+      "id": "ripio",
+      "name": "Ripio",
+      "type": "exchange",
+      "region": "latam",
+      "official_domains": [
+        {
+          "domain": "ripio.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "app_store",
+              "ref": "BitPagos, Inc."
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "(^|[.-])ripio"
+      }
+    },
+    {
+      "id": "safepal",
+      "name": "SafePal",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "safepal.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "safe[-_.]?pal"
+      }
+    },
+    {
+      "id": "trezor",
+      "name": "Trezor",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "trezor.io",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q102265616"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "trezor"
+      }
+    },
+    {
+      "id": "trustwallet",
+      "name": "Trust Wallet",
+      "type": "wallet",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "trustwallet.com",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            },
+            {
+              "type": "wikidata",
+              "ref": "https://www.wikidata.org/wiki/Q136330662"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "trust[-_.]?wallet"
+      }
+    },
+    {
+      "id": "uniswap",
+      "name": "Uniswap",
+      "type": "defi",
+      "region": "global",
+      "official_domains": [
+        {
+          "domain": "uniswap.org",
+          "verified_on": "2026-12-17",
+          "evidence": [
+            {
+              "type": "defillama",
+              "ref": "https://api.llama.fi/protocols"
+            }
+          ]
+        }
+      ],
+      "match": {
+        "pattern": "uni[-_.]?swap"
+      }
+    }
+  ]
+}

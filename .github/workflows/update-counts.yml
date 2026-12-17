@@ -1,0 +1,35 @@
+name: update-counts
+
+on:
+  schedule:
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/count.py && python scripts/build.py && python -m unittest tests.test_index
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          day=$(date -u +%F)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "counts/$day"
+          git add data/counts dist assets README.md README.pt-BR.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Count of $day"
+          git push -u origin "counts/$day"
+          gh pr create --title "Count of $day" --body "Automatic weekly count. Check for changes above 30% before merging."

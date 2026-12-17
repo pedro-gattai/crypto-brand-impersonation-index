@@ -1,0 +1,477 @@
+{
+  "date": "2026-12-17",
+  "lists": {
+    "scamsniffer": 351452,
+    "metamask": 127514,
+    "union": 467722,
+    "in_both": 11244
+  },
+  "total": {
+    "addresses": 28708,
+    "registered_domains": 16676,
+    "on_shared_hosting": 10861
+  },
+  "by_type": {
+    "defi": {
+      "addresses": 8427,
+      "registered_domains": 5947
+    },
+    "exchange": {
+      "addresses": 9560,
+      "registered_domains": 6082
+    },
+    "wallet": {
+      "addresses": 10745,
+      "registered_domains": 4719
+    }
+  },
+  "top_suffixes": [
+    [
+      "com",
+      6757
+    ],
+    [
+      "org",
+      798
+    ],
+    [
+      "com.cn",
+      732
+    ],
+    [
+      "xyz",
+      635
+    ],
+    [
+      "net",
+      627
+    ],
+    [
+      "app",
+      451
+    ],
+    [
+      "io",
+      450
+    ],
+    [
+      "top",
+      387
+    ],
+    [
+      "live",
+      285
+    ],
+    [
+      "ph",
+      274
+    ]
+  ],
+  "top_shared_hosts": [
+    [
+      "pages.dev",
+      5214
+    ],
+    [
+      "sites.google.com",
+      936
+    ],
+    [
+      "vercel.app",
+      869
+    ],
+    [
+      "gitbook.io",
+      696
+    ],
+    [
+      "webflow.io",
+      693
+    ],
+    [
+      "wixstudio.com",
+      673
+    ],
+    [
+      "blogspot.com",
+      320
+    ],
+    [
+      "typedream.app",
+      266
+    ],
+    [
+      "netlify.app",
+      233
+    ],
+    [
+      "web.app",
+      188
+    ]
+  ],
+  "brands": [
+    {
+      "brand_id": "coinbase",
+      "brand": "Coinbase",
+      "type": "exchange",
+      "region": "global",
+      "registered_domains": 2570,
+      "addresses": 4840,
+      "on_shared_hosting": 2035,
+      "in_scamsniffer": 1022,
+      "in_metamask": 3952
+    },
+    {
+      "brand_id": "metamask",
+      "brand": "MetaMask",
+      "type": "wallet",
+      "region": "global",
+      "registered_domains": 1516,
+      "addresses": 2979,
+      "on_shared_hosting": 1351,
+      "in_scamsniffer": 1463,
+      "in_metamask": 1624
+    },
+    {
+      "brand_id": "binance",
+      "brand": "Binance",
+      "type": "exchange",
+      "region": "global",
+      "registered_domains": 1367,
+      "addresses": 1518,
+      "on_shared_hosting": 118,
+      "in_scamsniffer": 650,
+      "in_metamask": 876
+    },
+    {
+      "brand_id": "lido",
+      "brand": "Lido",
+      "type": "defi",
+      "region": "global",
+      "registered_domains": 1264,
+      "addresses": 1520,
+      "on_shared_hosting": 181,
+      "in_scamsniffer": 1408,
+      "in_metamask": 122
+    },
+    {
+      "brand_id": "uniswap",
+      "brand": "Uniswap",
+      "type": "defi",
+      "region": "global",
+      "registered_domains": 1130,
+      "addresses": 1569,
+      "on_shared_hosting": 333,
+      "in_scamsniffer": 1222,
+      "in_metamask": 372
+    },
+    {
+      "brand_id": "trustwallet",
+      "brand": "Trust Wallet",
+      "type": "wallet",
+      "region": "global",
+      "registered_domains": 1048,
+      "addresses": 1569,
+      "on_shared_hosting": 470,
+      "in_scamsniffer": 468,
+      "in_metamask": 1151
+    },
+    {
+      "brand_id": "aave",
+      "brand": "Aave",
+      "type": "defi",
+      "region": "global",
+      "registered_domains": 1042,
+      "addresses": 1183,
+      "on_shared_hosting": 126,
+      "in_scamsniffer": 965,
+      "in_metamask": 273
+    },
+    {
+      "brand_id": "ledger",
+      "brand": "Ledger",
+      "type": "wallet",
+      "region": "global",
+      "registered_domains": 903,
+      "addresses": 1838,
+      "on_shared_hosting": 927,
+      "in_scamsniffer": 248,
+      "in_metamask": 1599
+    },
+    {
+      "brand_id": "okx",
+      "brand": "OKX",
+      "type": "exchange",
+      "region": "global",
+      "registered_domains": 837,
+      "addresses": 1624,
+      "on_shared_hosting": 777,
+      "in_scamsniffer": 668,
+      "in_metamask": 1054
+    },
+    {
+      "brand_id": "trezor",
+      "brand": "Trezor",
+      "type": "wallet",
+      "region": "global",
+      "registered_domains": 692,
+      "addresses": 2281,
+      "on_shared_hosting": 1566,
+      "in_scamsniffer": 109,
+      "in_metamask": 2181
+    },
+    {
+      "brand_id": "pancakeswap",
+      "brand": "PancakeSwap",
+      "type": "defi",
+      "region": "global",
+      "registered_domains": 627,
+      "addresses": 981,
+      "on_shared_hosting": 320,
+      "in_scamsniffer": 898,
+      "in_metamask": 94
+    },
+    {
+      "brand_id": "kraken",
+      "brand": "Kraken",
+      "type": "exchange",
+      "region": "global",
+      "registered_domains": 584,
+      "addresses": 769,
+      "on_shared_hosting": 161,
+      "in_scamsniffer": 105,
+      "in_metamask": 666
+    },
+    {
+      "brand_id": "hyperliquid",
+      "brand": "Hyperliquid",
+      "type": "defi",
+      "region": "global",
+      "registered_domains": 583,
+      "addresses": 722,
+      "on_shared_hosting": 131,
+      "in_scamsniffer": 465,
+      "in_metamask": 291
+    },
+    {
+      "brand_id": "1inch",
+      "brand": "1inch",
+      "type": "defi",
+      "region": "global",
+      "registered_domains": 564,
+      "addresses": 685,
+      "on_shared_hosting": 96,
+      "in_scamsniffer": 546,
+      "in_metamask": 148
+    },
+    {
+      "brand_id": "curve",
+      "brand": "Curve",
+      "type": "defi",
+      "region": "global",
+      "registered_domains": 312,
+      "addresses": 1134,
+      "on_shared_hosting": 796,
+      "in_scamsniffer": 343,
+      "in_metamask": 831
+    },
+    {
+      "brand_id": "jupiter",
+      "brand": "Jupiter",
+      "type": "defi",
+      "region": "global",
+      "registered_domains": 242,
+      "addresses": 333,
+      "on_shared_hosting": 77,
+      "in_scamsniffer": 259,
+      "in_metamask": 82
+    },
+    {
+      "brand_id": "bitget",
+      "brand": "Bitget",
+      "type": "exchange",
+      "region": "global",
+      "registered_domains": 240,
+      "addresses": 275,
+      "on_shared_hosting": 30,
+      "in_scamsniffer": 160,
+      "in_metamask": 123
+    },
+    {
+      "brand_id": "rabby",
+      "brand": "Rabby",
+      "type": "wallet",
+      "region": "global",
+      "registered_domains": 229,
+      "addresses": 886,
+      "on_shared_hosting": 581,
+      "in_scamsniffer": 121,
+      "in_metamask": 769
+    },
+    {
+      "brand_id": "raydium",
+      "brand": "Raydium",
+      "type": "defi",
+      "region": "global",
+      "registered_domains": 224,
+      "addresses": 304,
+      "on_shared_hosting": 70,
+      "in_scamsniffer": 238,
+      "in_metamask": 80
+    },
+    {
+      "brand_id": "kucoin",
+      "brand": "KuCoin",
+      "type": "exchange",
+      "region": "global",
+      "registered_domains": 201,
+      "addresses": 217,
+      "on_shared_hosting": 16,
+      "in_scamsniffer": 144,
+      "in_metamask": 74
+    },
+    {
+      "brand_id": "bybit",
+      "brand": "Bybit",
+      "type": "exchange",
+      "region": "global",
+      "registered_domains": 190,
+      "addresses": 210,
+      "on_shared_hosting": 17,
+      "in_scamsniffer": 114,
+      "in_metamask": 97
+    },
+    {
+      "brand_id": "exodus",
+      "brand": "Exodus",
+      "type": "wallet",
+      "region": "global",
+      "registered_domains": 139,
+      "addresses": 697,
+      "on_shared_hosting": 432,
+      "in_scamsniffer": 156,
+      "in_metamask": 542
+    },
+    {
+      "brand_id": "phantom",
+      "brand": "Phantom",
+      "type": "wallet",
+      "region": "global",
+      "registered_domains": 125,
+      "addresses": 387,
+      "on_shared_hosting": 256,
+      "in_scamsniffer": 92,
+      "in_metamask": 302
+    },
+    {
+      "brand_id": "safepal",
+      "brand": "SafePal",
+      "type": "wallet",
+      "region": "global",
+      "registered_domains": 115,
+      "addresses": 127,
+      "on_shared_hosting": 12,
+      "in_scamsniffer": 46,
+      "in_metamask": 83
+    },
+    {
+      "brand_id": "mexc",
+      "brand": "MEXC",
+      "type": "exchange",
+      "region": "global",
+      "registered_domains": 110,
+      "addresses": 112,
+      "on_shared_hosting": 2,
+      "in_scamsniffer": 38,
+      "in_metamask": 74
+    },
+    {
+      "brand_id": "bitso",
+      "brand": "Bitso",
+      "type": "exchange",
+      "region": "latam",
+      "registered_domains": 6,
+      "addresses": 6,
+      "on_shared_hosting": 0,
+      "in_scamsniffer": 2,
+      "in_metamask": 4
+    },
+    {
+      "brand_id": "foxbit",
+      "brand": "Foxbit",
+      "type": "exchange",
+      "region": "latam",
+      "registered_domains": 2,
+      "addresses": 2,
+      "on_shared_hosting": 0,
+      "in_scamsniffer": 0,
+      "in_metamask": 2
+    },
+    {
+      "brand_id": "mercadobitcoin",
+      "brand": "Mercado Bitcoin",
+      "type": "exchange",
+      "region": "latam",
+      "registered_domains": 2,
+      "addresses": 2,
+      "on_shared_hosting": 0,
+      "in_scamsniffer": 2,
+      "in_metamask": 0
+    },
+    {
+      "brand_id": "bipa",
+      "brand": "Bipa",
+      "type": "exchange",
+      "region": "latam",
+      "registered_domains": 0,
+      "addresses": 0,
+      "on_shared_hosting": 0,
+      "in_scamsniffer": 0,
+      "in_metamask": 0
+    },
+    {
+      "brand_id": "bity",
+      "brand": "Bity",
+      "type": "exchange",
+      "region": "latam",
+      "registered_domains": 0,
+      "addresses": 0,
+      "on_shared_hosting": 0,
+      "in_scamsniffer": 0,
+      "in_metamask": 0
+    },
+    {
+      "brand_id": "coinext",
+      "brand": "Coinext",
+      "type": "exchange",
+      "region": "latam",
+      "registered_domains": 0,
+      "addresses": 1,
+      "on_shared_hosting": 1,
+      "in_scamsniffer": 0,
+      "in_metamask": 1
+    },
+    {
+      "brand_id": "novadax",
+      "brand": "NovaDAX",
+      "type": "exchange",
+      "region": "latam",
+      "registered_domains": 0,
+      "addresses": 0,
+      "on_shared_hosting": 0,
+      "in_scamsniffer": 0,
+      "in_metamask": 0
+    },
+    {
+      "brand_id": "ripio",
+      "brand": "Ripio",
+      "type": "exchange",
+      "region": "latam",
+      "registered_domains": 0,
+      "addresses": 0,
+      "on_shared_hosting": 0,
+      "in_scamsniffer": 0,
+      "in_metamask": 0
+    }
+  ]
+}

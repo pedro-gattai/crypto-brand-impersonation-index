@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it and the date of the count."
+title: "Crypto Brand Impersonation Index"
+type: dataset
+authors:
+  - family-names: Gattai
+    given-names: Pedro
+repository-code: "https://github.com/pedro-gattai/crypto-brand-impersonation-index"
+license: CC-BY-4.0
+keywords: [phishing, cryptocurrency, brand-impersonation, domains]

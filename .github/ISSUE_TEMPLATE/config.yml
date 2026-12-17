@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Fake, hijacked or sold domain in the index
+    url: https://github.com/pedro-gattai/crypto-brand-impersonation-index/security/advisories/new
+    about: Report it in private so it can be removed first.
+  - name: Report a scam site
+    url: https://github.com/MetaMask/eth-phishing-detect/issues
+    about: This index never publishes scam addresses.
