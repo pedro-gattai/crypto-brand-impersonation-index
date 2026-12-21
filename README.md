@@ -14,7 +14,7 @@
 </picture>
 
 <!-- summary:start -->
-**2026-12-17:** 56,610 listed phishing addresses use the name of one of 132 brands, on 37,891 registered domains. 28% of the addresses sit on free hosting or site builders.
+**2026-12-21:** 55,940 listed phishing addresses use the name of one of 132 brands, on 37,810 registered domains. 27% of the addresses sit on free hosting or site builders.
 <!-- summary:end -->
 
 ## Why
@@ -78,28 +78,28 @@ Pin a release or a commit in production. Files are described in [docs/DATA.md](d
 <!-- table:start -->
 | Brand | Type | Registered domains | Addresses |
 |---|---|---:|---:|
-| Coinbase | Exchange | 2,569 | 4,805 |
-| MetaMask | Wallet | 1,516 | 2,936 |
-| Binance | Exchange | 1,367 | 1,518 |
+| Coinbase | Exchange | 2,559 | 5,057 |
+| MetaMask | Wallet | 1,487 | 2,942 |
+| Binance | Exchange | 1,377 | 1,529 |
 | ZKsync | Network | 1,176 | 1,398 |
 | Lido | DEX / DeFi | 1,160 | 1,402 |
-| Uniswap | DEX / DeFi | 1,130 | 1,569 |
-| Arbitrum | Network | 1,071 | 1,465 |
-| Trust Wallet | Wallet | 1,047 | 1,568 |
-| Aave | DEX / DeFi | 1,041 | 1,182 |
+| Uniswap | DEX / DeFi | 1,134 | 1,572 |
+| Arbitrum | Network | 1,072 | 1,467 |
+| Trust Wallet | Wallet | 1,040 | 1,564 |
+| Aave | DEX / DeFi | 1,020 | 1,161 |
 | LayerZero | Service | 980 | 1,146 |
-| OKX | Exchange | 835 | 1,622 |
-| Ledger | Wallet | 834 | 1,741 |
-| EigenCloud (formerly EigenLayer) | DEX / DeFi | 811 | 972 |
-| Starknet | Network | 807 | 962 |
-| Optimism | Network | 794 | 871 |
-| OpenSea | Service | 782 | 2,685 |
-| Ethena | DEX / DeFi | 773 | 1,078 |
-| Pendle | DEX / DeFi | 729 | 812 |
+| OKX | Exchange | 860 | 1,649 |
+| Ledger | Wallet | 844 | 1,751 |
+| EigenCloud (formerly EigenLayer) | DEX / DeFi | 812 | 973 |
+| Starknet | Network | 804 | 960 |
+| Optimism | Network | 793 | 870 |
+| OpenSea | Service | 780 | 2,686 |
+| Ethena | DEX / DeFi | 771 | 1,075 |
+| Pendle | DEX / DeFi | 728 | 811 |
 | Blur | Service | 726 | 842 |
-| Trezor | Wallet | 692 | 2,281 |
+| Renzo | DEX / DeFi | 668 | 780 |
 
-All brands: [`data/counts/2026-12-17.csv`](data/counts/2026-12-17.csv)
+All brands: [`data/counts/2026-12-21.csv`](data/counts/2026-12-21.csv)
 <!-- table:end -->
 
 A high number does **not** mean a brand is unsafe. It means scammers use its name. These are matches by name in two open lists, with known limits: read the [method](docs/METHOD.md) before citing.
