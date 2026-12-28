@@ -10,7 +10,7 @@
 </picture>
 
 <!-- summary:start -->
-**17/12/2026:** 56.610 endereços de phishing listados usam o nome de uma de 132 marcas, em 37.891 domínios registrados. 28% dos endereços estão em hospedagem gratuita ou construtores de site.
+**28/12/2026:** 56.139 endereços de phishing listados usam o nome de uma de 132 marcas, em 37.720 domínios registrados. 28% dos endereços estão em hospedagem gratuita ou construtores de site.
 <!-- summary:end -->
 
 ## Por que existe
@@ -32,28 +32,28 @@ Compare o **final** do endereço, a partir de um ponto: `uniswap.org.exemplo.top
 <!-- table:start -->
 | Marca | Tipo | Domínios registrados | Endereços |
 |---|---|---:|---:|
-| Coinbase | Corretora | 2.569 | 4.805 |
-| MetaMask | Carteira | 1.516 | 2.936 |
-| Binance | Corretora | 1.367 | 1.518 |
-| ZKsync | Rede | 1.176 | 1.398 |
-| Lido | DEX / DeFi | 1.160 | 1.402 |
-| Uniswap | DEX / DeFi | 1.130 | 1.569 |
-| Arbitrum | Rede | 1.071 | 1.465 |
-| Trust Wallet | Carteira | 1.047 | 1.568 |
-| Aave | DEX / DeFi | 1.041 | 1.182 |
-| LayerZero | Serviço | 980 | 1.146 |
-| OKX | Corretora | 835 | 1.622 |
-| Ledger | Carteira | 834 | 1.741 |
-| EigenCloud (formerly EigenLayer) | DEX / DeFi | 811 | 972 |
-| Starknet | Rede | 807 | 962 |
-| Optimism | Rede | 794 | 871 |
-| OpenSea | Serviço | 782 | 2.685 |
-| Ethena | DEX / DeFi | 773 | 1.078 |
-| Pendle | DEX / DeFi | 729 | 812 |
-| Blur | Serviço | 726 | 842 |
-| Trezor | Carteira | 692 | 2.281 |
+| Coinbase | Corretora | 2.538 | 5.279 |
+| MetaMask | Carteira | 1.491 | 3.044 |
+| Binance | Corretora | 1.402 | 1.554 |
+| ZKsync | Rede | 1.176 | 1.397 |
+| Lido | DEX / DeFi | 1.158 | 1.403 |
+| Uniswap | DEX / DeFi | 1.125 | 1.558 |
+| Arbitrum | Rede | 1.073 | 1.467 |
+| Trust Wallet | Carteira | 1.026 | 1.556 |
+| Aave | DEX / DeFi | 1.016 | 1.158 |
+| LayerZero | Serviço | 980 | 1.147 |
+| OKX | Corretora | 904 | 1.693 |
+| Ledger | Carteira | 836 | 1.749 |
+| EigenCloud (formerly EigenLayer) | DEX / DeFi | 812 | 973 |
+| Starknet | Rede | 801 | 958 |
+| Optimism | Rede | 793 | 869 |
+| OpenSea | Serviço | 777 | 2.685 |
+| Ethena | DEX / DeFi | 772 | 1.076 |
+| Blur | Serviço | 725 | 841 |
+| Pendle | DEX / DeFi | 711 | 794 |
+| Renzo | DEX / DeFi | 668 | 780 |
 
-Todas as marcas: [`data/counts/2026-12-17.csv`](data/counts/2026-12-17.csv)
+Todas as marcas: [`data/counts/2026-12-28.csv`](data/counts/2026-12-28.csv)
 <!-- table:end -->
 
 Número alto **não** quer dizer que a marca é insegura. Quer dizer que golpistas usam o nome dela. Antes de citar, leia o [método](docs/METHOD.md).
