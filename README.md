@@ -14,7 +14,7 @@
 </picture>
 
 <!-- summary:start -->
-**2026-12-17:** 56,610 listed phishing addresses use the name of one of 132 brands, on 37,891 registered domains. 28% of the addresses sit on free hosting or site builders.
+**2026-12-28:** 56,139 listed phishing addresses use the name of one of 132 brands, on 37,720 registered domains. 28% of the addresses sit on free hosting or site builders.
 <!-- summary:end -->
 
 ## Why
@@ -78,28 +78,28 @@ Pin a release or a commit in production. Files are described in [docs/DATA.md](d
 <!-- table:start -->
 | Brand | Type | Registered domains | Addresses |
 |---|---|---:|---:|
-| Coinbase | Exchange | 2,569 | 4,805 |
-| MetaMask | Wallet | 1,516 | 2,936 |
-| Binance | Exchange | 1,367 | 1,518 |
-| ZKsync | Network | 1,176 | 1,398 |
-| Lido | DEX / DeFi | 1,160 | 1,402 |
-| Uniswap | DEX / DeFi | 1,130 | 1,569 |
-| Arbitrum | Network | 1,071 | 1,465 |
-| Trust Wallet | Wallet | 1,047 | 1,568 |
-| Aave | DEX / DeFi | 1,041 | 1,182 |
-| LayerZero | Service | 980 | 1,146 |
-| OKX | Exchange | 835 | 1,622 |
-| Ledger | Wallet | 834 | 1,741 |
-| EigenCloud (formerly EigenLayer) | DEX / DeFi | 811 | 972 |
-| Starknet | Network | 807 | 962 |
-| Optimism | Network | 794 | 871 |
-| OpenSea | Service | 782 | 2,685 |
-| Ethena | DEX / DeFi | 773 | 1,078 |
-| Pendle | DEX / DeFi | 729 | 812 |
-| Blur | Service | 726 | 842 |
-| Trezor | Wallet | 692 | 2,281 |
+| Coinbase | Exchange | 2,538 | 5,279 |
+| MetaMask | Wallet | 1,491 | 3,044 |
+| Binance | Exchange | 1,402 | 1,554 |
+| ZKsync | Network | 1,176 | 1,397 |
+| Lido | DEX / DeFi | 1,158 | 1,403 |
+| Uniswap | DEX / DeFi | 1,125 | 1,558 |
+| Arbitrum | Network | 1,073 | 1,467 |
+| Trust Wallet | Wallet | 1,026 | 1,556 |
+| Aave | DEX / DeFi | 1,016 | 1,158 |
+| LayerZero | Service | 980 | 1,147 |
+| OKX | Exchange | 904 | 1,693 |
+| Ledger | Wallet | 836 | 1,749 |
+| EigenCloud (formerly EigenLayer) | DEX / DeFi | 812 | 973 |
+| Starknet | Network | 801 | 958 |
+| Optimism | Network | 793 | 869 |
+| OpenSea | Service | 777 | 2,685 |
+| Ethena | DEX / DeFi | 772 | 1,076 |
+| Blur | Service | 725 | 841 |
+| Pendle | DEX / DeFi | 711 | 794 |
+| Renzo | DEX / DeFi | 668 | 780 |
 
-All brands: [`data/counts/2026-12-17.csv`](data/counts/2026-12-17.csv)
+All brands: [`data/counts/2026-12-28.csv`](data/counts/2026-12-28.csv)
 <!-- table:end -->
 
 A high number does **not** mean a brand is unsafe. It means scammers use its name. These are matches by name in two open lists, with known limits: read the [method](docs/METHOD.md) before citing.

@@ -1,44 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 526" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
 <title id="t">Registered phishing domains that use each brand name</title>
-<desc id="d">Coinbase 2,569; MetaMask 1,516; Binance 1,367; ZKsync 1,176; Lido 1,160; Uniswap 1,130; Arbitrum 1,071; Trust Wallet 1,047; Aave 1,041; LayerZero 980; OKX 835; Ledger 834</desc>
+<desc id="d">Coinbase 2,538; MetaMask 1,491; Binance 1,402; ZKsync 1,176; Lido 1,158; Uniswap 1,125; Arbitrum 1,073; Trust Wallet 1,026; Aave 1,016; LayerZero 980; OKX 904; Ledger 836</desc>
 <rect width="800" height="526" fill="#ffffff"/>
 <text x="24" y="34" font-size="19" font-weight="600" fill="#191919">Brand names most used by listed phishing domains</text>
-<text x="24" y="58" font-size="14" fill="#666666">Registered domains per brand, 2026-12-17. Not a measure of how safe a brand is.</text>
+<text x="24" y="58" font-size="14" fill="#666666">Registered domains per brand, 2026-12-28. Not a measure of how safe a brand is.</text>
 <text x="138" y="99" font-size="14" text-anchor="end" fill="#191919">Coinbase</text>
 <path d="M150 84h556a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-556z" fill="#257de0"/>
-<text x="718" y="100" font-size="14" fill="#191919">2,569</text>
+<text x="718" y="100" font-size="14" fill="#191919">2,538</text>
 <text x="138" y="133" font-size="14" text-anchor="end" fill="#191919">MetaMask</text>
-<path d="M150 118h326a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-326z" fill="#257de0"/>
-<text x="488" y="134" font-size="14" fill="#191919">1,516</text>
+<path d="M150 118h325a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-325z" fill="#257de0"/>
+<text x="487" y="134" font-size="14" fill="#191919">1,491</text>
 <text x="138" y="167" font-size="14" text-anchor="end" fill="#191919">Binance</text>
-<path d="M150 152h294a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-294z" fill="#257de0"/>
-<text x="456" y="168" font-size="14" fill="#191919">1,367</text>
+<path d="M150 152h305a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-305z" fill="#257de0"/>
+<text x="467" y="168" font-size="14" fill="#191919">1,402</text>
 <text x="138" y="201" font-size="14" text-anchor="end" fill="#191919">ZKsync</text>
-<path d="M150 186h252a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-252z" fill="#257de0"/>
-<text x="414" y="202" font-size="14" fill="#191919">1,176</text>
+<path d="M150 186h255a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-255z" fill="#257de0"/>
+<text x="417" y="202" font-size="14" fill="#191919">1,176</text>
 <text x="138" y="235" font-size="14" text-anchor="end" fill="#191919">Lido</text>
-<path d="M150 220h249a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-249z" fill="#257de0"/>
-<text x="411" y="236" font-size="14" fill="#191919">1,160</text>
+<path d="M150 220h252a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-252z" fill="#257de0"/>
+<text x="414" y="236" font-size="14" fill="#191919">1,158</text>
 <text x="138" y="269" font-size="14" text-anchor="end" fill="#191919">Uniswap</text>
-<path d="M150 254h242a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-242z" fill="#257de0"/>
-<text x="404" y="270" font-size="14" fill="#191919">1,130</text>
+<path d="M150 254h244a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-244z" fill="#257de0"/>
+<text x="406" y="270" font-size="14" fill="#191919">1,125</text>
 <text x="138" y="303" font-size="14" text-anchor="end" fill="#191919">Arbitrum</text>
-<path d="M150 288h229a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-229z" fill="#257de0"/>
-<text x="391" y="304" font-size="14" fill="#191919">1,071</text>
+<path d="M150 288h233a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-233z" fill="#257de0"/>
+<text x="395" y="304" font-size="14" fill="#191919">1,073</text>
 <text x="138" y="337" font-size="14" text-anchor="end" fill="#191919">Trust Wallet</text>
-<path d="M150 322h224a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-224z" fill="#257de0"/>
-<text x="386" y="338" font-size="14" fill="#191919">1,047</text>
+<path d="M150 322h222a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-222z" fill="#257de0"/>
+<text x="384" y="338" font-size="14" fill="#191919">1,026</text>
 <text x="138" y="371" font-size="14" text-anchor="end" fill="#191919">Aave</text>
-<path d="M150 356h223a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-223z" fill="#257de0"/>
-<text x="385" y="372" font-size="14" fill="#191919">1,041</text>
+<path d="M150 356h220a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-220z" fill="#257de0"/>
+<text x="382" y="372" font-size="14" fill="#191919">1,016</text>
 <text x="138" y="405" font-size="14" text-anchor="end" fill="#191919">LayerZero</text>
-<path d="M150 390h210a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-210z" fill="#257de0"/>
-<text x="372" y="406" font-size="14" fill="#191919">980</text>
+<path d="M150 390h212a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-212z" fill="#257de0"/>
+<text x="374" y="406" font-size="14" fill="#191919">980</text>
 <text x="138" y="439" font-size="14" text-anchor="end" fill="#191919">OKX</text>
-<path d="M150 424h178a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-178z" fill="#257de0"/>
-<text x="340" y="440" font-size="14" fill="#191919">835</text>
+<path d="M150 424h195a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-195z" fill="#257de0"/>
+<text x="357" y="440" font-size="14" fill="#191919">904</text>
 <text x="138" y="473" font-size="14" text-anchor="end" fill="#191919">Ledger</text>
-<path d="M150 458h178a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-178z" fill="#257de0"/>
-<text x="340" y="474" font-size="14" fill="#191919">834</text>
+<path d="M150 458h180a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-180z" fill="#257de0"/>
+<text x="342" y="474" font-size="14" fill="#191919">836</text>
 <path d="M150 78V488" stroke="#c2c2c2" stroke-width="1"/>
 <text x="24" y="512" font-size="12" fill="#666666">Sources: ScamSniffer and MetaMask open lists. Crypto Brand Impersonation Index, CC BY 4.0.</text></svg>
